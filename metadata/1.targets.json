@@ -1,0 +1,302 @@
+{
+	"signatures": [
+		{
+			"keyid": "18799f0560689cade37989685b415b35e4cc9d726a78ed7471564ffca317db5d",
+			"sig": "973c07a912fecc7fe9e6893c4e26a1201ecbd4ec7727408caf531e4e41519038c42fcc78d7a09d5646f80db933bfa0a8929bc9dc697a02349a4f51dc9bfe390c"
+		}
+	],
+	"signed": {
+		"_type": "targets",
+		"expires": "2027-03-06T07:09:40Z",
+		"spec_version": "1.0.31",
+		"targets": {
+			"php/8.1.34/linux-amd64/php-8.1.34-linux-amd64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.1.34",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/570874d99d92f2f5f0e97dcec7295f3212463d8f6bfe0c235913ee6187cc7942.php-8.1.34-linux-amd64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "570874d99d92f2f5f0e97dcec7295f3212463d8f6bfe0c235913ee6187cc7942",
+					"sha512": "69d849864d6402c086c4d650e340dfe077f7530d1a6ab8b939e805e2f6534c1971db143f3ed253d3060e8770c19cb6c3bb5df78601c036f76fc931d8d14073d1"
+				},
+				"length": 78881792
+			},
+			"php/8.2.36/darwin-amd64/php-8.2.36-darwin-amd64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.2.36",
+						"os": "darwin",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/e8811e2768655cc46b001d15517b2d18ae97998be291fb94b3f9e48540b639e6.php-8.2.36-darwin-amd64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "e8811e2768655cc46b001d15517b2d18ae97998be291fb94b3f9e48540b639e6",
+					"sha512": "a08ae33d1ed4919d516b2a0b4f90a1bce6cb39835aa9710feafd041ad175340a65747725ee71f405d0692ba5a6af3d67417a6182fe49ff7a1bc0c4a649eb7a61"
+				},
+				"length": 72801508
+			},
+			"php/8.2.36/darwin-arm64/php-8.2.36-darwin-arm64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.2.36",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/a3a9b9a9d7c8a301eb04a25a36341dec761c21f55a2de34bc8da316164d595f2.php-8.2.36-darwin-arm64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "a3a9b9a9d7c8a301eb04a25a36341dec761c21f55a2de34bc8da316164d595f2",
+					"sha512": "1c4d86e284faa564445cd0e2ad5f5d0089c2793b5d75005c02d9e6e5d69dafbc5a033c158729b5e010923b98d7880160a3e01c22647f29a6177d8010828f6f58"
+				},
+				"length": 71929766
+			},
+			"php/8.2.36/linux-amd64/php-8.2.36-linux-amd64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.2.36",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/5130b2c072a46e20c35e98b187046ce611a0213f6b4b77f1ef10f4154ae3106d.php-8.2.36-linux-amd64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "5130b2c072a46e20c35e98b187046ce611a0213f6b4b77f1ef10f4154ae3106d",
+					"sha512": "3704ed2e55c992e28b679148d8e8ace2e0cc0bec4513a50e09aa65071a82f256836ec256de4a3610eff68b4f5de6a4ae3c4b9b483a6e285f234c683a1bb45f39"
+				},
+				"length": 80041638
+			},
+			"php/8.3.37/darwin-amd64/php-8.3.37-darwin-amd64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.3.37",
+						"os": "darwin",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/ad8186ecaf3059aa4d9410e3152e0e6a1fe024d51852c261e376658a9bcfb837.php-8.3.37-darwin-amd64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "ad8186ecaf3059aa4d9410e3152e0e6a1fe024d51852c261e376658a9bcfb837",
+					"sha512": "0f300abcbb06bf37a6696f5a68aa435ec7659abee7a6bedffebd5ea45157a62ecdce428beacb342dcaa7061ec281820fe24952e4ffe927099ea508f3a570c7a7"
+				},
+				"length": 73024871
+			},
+			"php/8.3.37/darwin-arm64/php-8.3.37-darwin-arm64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.3.37",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/83acd5d930650ffeba8835446f57b041eb19675410cdab4a75fc0632dec3aca4.php-8.3.37-darwin-arm64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "83acd5d930650ffeba8835446f57b041eb19675410cdab4a75fc0632dec3aca4",
+					"sha512": "20c4d1ea2900acd92aec0e3da7932b12fdd28f160d4e8150c13035cde4c552aa463c3346eefabc34aa53a2c7b19e9524c35c53c56152cf5d53d6b697435972d6"
+				},
+				"length": 72147669
+			},
+			"php/8.3.37/linux-amd64/php-8.3.37-linux-amd64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.3.37",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/1732cc82266f22cd5c331127c0cf413c34f3debcb2a408cf1166f61f8b465881.php-8.3.37-linux-amd64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "1732cc82266f22cd5c331127c0cf413c34f3debcb2a408cf1166f61f8b465881",
+					"sha512": "39858b0cefbfaeffcabaa9109431fc7493cdb939677aa6ad31121973f8c553833ea8e1240492ab6d6f15272eb26c69fd1206366814c5262849dee1fb06a4623d"
+				},
+				"length": 80337434
+			},
+			"php/8.4.28/darwin-amd64/php-8.4.28-darwin-amd64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.4.28",
+						"os": "darwin",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/ac1087784930c61e3e2db0345498b06ccd9f74e74a582c07a1ff5b781322af7f.php-8.4.28-darwin-amd64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "ac1087784930c61e3e2db0345498b06ccd9f74e74a582c07a1ff5b781322af7f",
+					"sha512": "8ad5a980913e94063c39a60c46fa00280256bc156b47a777ca79f39c61e106907912105d3a3b6484d26407a904e044c3a29dee65523828948317781580d5edc5"
+				},
+				"length": 74850771
+			},
+			"php/8.4.28/darwin-arm64/php-8.4.28-darwin-arm64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.4.28",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/46b6bc5f96fa96edf2ee3e11d6a82286bd882713c1a21021656519cf3442f231.php-8.4.28-darwin-arm64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "46b6bc5f96fa96edf2ee3e11d6a82286bd882713c1a21021656519cf3442f231",
+					"sha512": "34d4e5d722e5aeaf2eee8121deed9ba07de0e43bcc8c661a263d95ba86d09a128ffeebc326e8a7905cb214986d98edcd65ae278448ec8c40fc0de764ddea1cbd"
+				},
+				"length": 73484083
+			},
+			"php/8.4.28/linux-amd64/php-8.4.28-linux-amd64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.4.28",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/fa4226135753e58283bf83817d95bedad202a8c55ca92ad585ce8b54069ce77d.php-8.4.28-linux-amd64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "fa4226135753e58283bf83817d95bedad202a8c55ca92ad585ce8b54069ce77d",
+					"sha512": "41c92008363cc6c18625ad385888b5e3f4678b661750dc9d0d48b55c0e63c9488d41de6ee59156d04923accc02b03088c9ec5f91d6bc8b40d518c0c419b89d2d"
+				},
+				"length": 82702780
+			},
+			"php/8.5.13/darwin-amd64/php-8.5.13-darwin-amd64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.5.13",
+						"os": "darwin",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/bb5dca91ad93b4ebcca2c4f5d16a1ed6808b0c55a65aefb984e0c5b36617ffb7.php-8.5.13-darwin-amd64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "bb5dca91ad93b4ebcca2c4f5d16a1ed6808b0c55a65aefb984e0c5b36617ffb7",
+					"sha512": "e156e1b2189d3ac62c78fd6762a2c54586291b15dc78c21f931f11e170eee0604a92d8d18750e211e6091761b4b1efb098dec539daa1eea18fb160ba269a9279"
+				},
+				"length": 77720574
+			},
+			"php/8.5.13/darwin-arm64/php-8.5.13-darwin-arm64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.5.13",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/34a21ebc64245933d044cffe304d6254839d89c96fb97470bf999b430e4e80fc.php-8.5.13-darwin-arm64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "34a21ebc64245933d044cffe304d6254839d89c96fb97470bf999b430e4e80fc",
+					"sha512": "a402a10f6592afcf10042eb32b89281041a296d08d432a46d42cbab8e0ecaaafa2bff411a93befa634ec6ad209e802a58346fb5e09d5bd5aacb6567b541c31ed"
+				},
+				"length": 76639264
+			},
+			"php/8.5.13/linux-amd64/php-8.5.13-linux-amd64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.5.13",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/b00d53b8813d3121cef140433c0a36113d88fd1b3d5cb3de6e2f17287ecd650d.php-8.5.13-linux-amd64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "b00d53b8813d3121cef140433c0a36113d88fd1b3d5cb3de6e2f17287ecd650d",
+					"sha512": "3dab4ac5019e24ab640bc0a2608384dcdb5fb53c43cb89856d8667c82b26f7b9483b414abfece9a88c7e64e44ed0ea33c958270837e73235243f3ed7d289edaa"
+				},
+				"length": 85681071
+			}
+		},
+		"version": 1
+	}
+}
