@@ -1,0 +1,2499 @@
+{
+	"signatures": [
+		{
+			"keyid": "18799f0560689cade37989685b415b35e4cc9d726a78ed7471564ffca317db5d",
+			"sig": "cefb989874ac508d68a55a47f32c2bed6bf4fa1b36bddd9c73cc3b2ba24ae549d5d8f793d1fa51af8c3b370bd5abbd0c885bfab005a982f8d18a361c20010d04"
+		}
+	],
+	"signed": {
+		"_type": "targets",
+		"expires": "2027-03-06T10:40:29Z",
+		"spec_version": "1.0.31",
+		"targets": {
+			"cacert/2026.12.06/any-any/cacert.pem": {
+				"custom": {
+					"marsa": {
+						"component": "cacert",
+						"version": "2026.12.06",
+						"os": "any",
+						"arch": "any",
+						"format": "bin",
+						"binary": "cacert.pem",
+						"urls": [
+							"https://curl.se/ca/cacert.pem"
+						],
+						"upstream": "https://curl.se/ca/cacert.pem",
+						"upstreamCheck": "sha256 published by curl.se"
+					}
+				},
+				"hashes": {
+					"sha256": "e356a5219f234da64b8589947e3a6f1ed9fc0906358c8d354d804bf3c0ff2f12",
+					"sha512": "a7c464e7423c9ed32781b3b9b8e3da0d6241509c4dfa4f3a669758a53c83777a818ef6125d15adf19e1e196b274e6e5fcb97df58ee848173c376eb2f87ccfe13"
+				},
+				"length": 189475
+			},
+			"cloudflared/2026.12.0/darwin-amd64/cloudflared-darwin-amd64.tgz": {
+				"custom": {
+					"marsa": {
+						"component": "cloudflared",
+						"version": "2026.12.0",
+						"os": "darwin",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"binary": "cloudflared",
+						"urls": [
+							"https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-darwin-amd64.tgz"
+						],
+						"upstream": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-darwin-amd64.tgz",
+						"upstreamCheck": "sha256 digest of the GitHub release asset (cloudflare/cloudflared 2026.12.0)"
+					}
+				},
+				"hashes": {
+					"sha256": "09d1bf18ac1659e14d008e4111be2e312b0227173ace39f96219c8e1fa3bf5a7",
+					"sha512": "3498568df699633d1a5d9ce5515a1bf003cfe05b5bbdaf42e55f70ca10dd9942f3482a53d3bdacad32e271021d226fe21883f3657ff3705e5c0b6e38015246d0"
+				},
+				"length": 21901409
+			},
+			"cloudflared/2026.12.0/darwin-arm64/cloudflared-darwin-arm64.tgz": {
+				"custom": {
+					"marsa": {
+						"component": "cloudflared",
+						"version": "2026.12.0",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"binary": "cloudflared",
+						"urls": [
+							"https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-darwin-arm64.tgz"
+						],
+						"upstream": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-darwin-arm64.tgz",
+						"upstreamCheck": "sha256 digest of the GitHub release asset (cloudflare/cloudflared 2026.12.0)"
+					}
+				},
+				"hashes": {
+					"sha256": "898c3fbb9660b56c1badc03e9cb978e9c503c206dc9ce611126da681de726d60",
+					"sha512": "a9ee1f29b6ca0247a42d44f95aea1df47c717566a64aed3cdae04fdcd17777fe2b248222bee59653800617b6879e5598625e09af19c3baf2169e8faa234c94ff"
+				},
+				"length": 19979778
+			},
+			"cloudflared/2026.12.0/linux-amd64/cloudflared-linux-amd64": {
+				"custom": {
+					"marsa": {
+						"component": "cloudflared",
+						"version": "2026.12.0",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "bin",
+						"binary": "cloudflared",
+						"urls": [
+							"https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-linux-amd64"
+						],
+						"upstream": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-linux-amd64",
+						"upstreamCheck": "sha256 digest of the GitHub release asset (cloudflare/cloudflared 2026.12.0)"
+					}
+				},
+				"hashes": {
+					"sha256": "55a73f40dfac9bee4a3bde83d8e8ff9364ba35816c4921adca949dc4fb9ba3ef",
+					"sha512": "1faa23736c45b1768cf67d88f14aaa1dbf7141dea59ad01d604e426d5d2eaf7dc9d0677032252a68f22d37676bdcaad056a580d1ccad4306c6649372a05bd09b"
+				},
+				"length": 40420102
+			},
+			"cloudflared/2026.12.0/linux-arm64/cloudflared-linux-arm64": {
+				"custom": {
+					"marsa": {
+						"component": "cloudflared",
+						"version": "2026.12.0",
+						"os": "linux",
+						"arch": "arm64",
+						"format": "bin",
+						"binary": "cloudflared",
+						"urls": [
+							"https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-linux-arm64"
+						],
+						"upstream": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-linux-arm64",
+						"upstreamCheck": "sha256 digest of the GitHub release asset (cloudflare/cloudflared 2026.12.0)"
+					}
+				},
+				"hashes": {
+					"sha256": "113022beb797eb4bb1fa4a32f451aac7ea013dbfad1a55ee22b59c424bf2d373",
+					"sha512": "ce6626b2dee31ad832c74c37cf2fc7e784548d5561e9179c5954e008f6af072c2390aeb1d7406c23c6ac83ce35628673a19b035a0604e11e9da19fc5686699e2"
+				},
+				"length": 37846263
+			},
+			"cloudflared/2026.12.0/windows-amd64/cloudflared-windows-amd64.exe": {
+				"custom": {
+					"marsa": {
+						"component": "cloudflared",
+						"version": "2026.12.0",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "bin",
+						"binary": "cloudflared",
+						"urls": [
+							"https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-windows-amd64.exe"
+						],
+						"upstream": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-windows-amd64.exe",
+						"upstreamCheck": "sha256 digest of the GitHub release asset (cloudflare/cloudflared 2026.12.0)"
+					}
+				},
+				"hashes": {
+					"sha256": "d0e5ea55d46d0d28e5b55029f5a960b08751594634eb75e43652aeeb0082bcba",
+					"sha512": "af0d802c6daac8cd686a4bd86dc5c98ab39a0e2deee57f5b613fe616acf1cbf021e95f2826a1536e06167c7e7bb46942079b8047a0f8ea76fbfc7e0880775593"
+				},
+				"length": 55584112
+			},
+			"composer/2.11.3/any-any/composer.phar": {
+				"custom": {
+					"marsa": {
+						"component": "composer",
+						"version": "2.11.3",
+						"os": "any",
+						"arch": "any",
+						"format": "bin",
+						"binary": "composer.phar",
+						"urls": [
+							"https://getcomposer.org/download/2.11.3/composer.phar"
+						],
+						"upstream": "https://getcomposer.org/download/2.11.3/composer.phar",
+						"upstreamCheck": "sha256 published by getcomposer.org"
+					}
+				},
+				"hashes": {
+					"sha256": "04f8b003da4e3a2459056591fbfebd02b4dc3e5adeb158616b90cf55a65113ec",
+					"sha512": "35974b694dc3fad716bd0ffaf00e2b567bcf9595ce9944d845cbd02f408d683ac3d07ff56278aa13858b2f14296eae568154257c8a986905bb182ba2837acdef"
+				},
+				"length": 3820169
+			},
+			"mailpit/1.34.1/darwin-amd64/mailpit-darwin-amd64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "mailpit",
+						"version": "1.34.1",
+						"os": "darwin",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"binary": "mailpit",
+						"urls": [
+							"https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-darwin-amd64.tar.gz"
+						],
+						"upstream": "https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-darwin-amd64.tar.gz",
+						"upstreamCheck": "sha256 digest of the GitHub release asset (axllent/mailpit v1.34.1)"
+					}
+				},
+				"hashes": {
+					"sha256": "85521713bd38f73c6fce2ffdfd756df1644f6e6e294334aa944d485e76c45d56",
+					"sha512": "c5ef86c96eb8334af529e1f5646ed7a5efa284deb1cbe9b7771e396b1a5763eca8a00ac02a3dc48b58ddbda6b0a14b2fae199419f8803473b97cafd63782e22a"
+				},
+				"length": 11240454
+			},
+			"mailpit/1.34.1/darwin-arm64/mailpit-darwin-arm64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "mailpit",
+						"version": "1.34.1",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"binary": "mailpit",
+						"urls": [
+							"https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-darwin-arm64.tar.gz"
+						],
+						"upstream": "https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-darwin-arm64.tar.gz",
+						"upstreamCheck": "sha256 digest of the GitHub release asset (axllent/mailpit v1.34.1)"
+					}
+				},
+				"hashes": {
+					"sha256": "78d38a3a625d52133cc1542fda6f2936eae9e27b21996b89ca777a85d906144e",
+					"sha512": "026e26a06a53a918641eea5c4099eb602d3212cdc00c0e7dcc048b8b8d0f0fd80ab8b41c6044b7bb0a269e856cb501a193631c3d15179221e499f50b4bcc5af5"
+				},
+				"length": 10498804
+			},
+			"mailpit/1.34.1/linux-amd64/mailpit-linux-amd64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "mailpit",
+						"version": "1.34.1",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"binary": "mailpit",
+						"urls": [
+							"https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-linux-amd64.tar.gz"
+						],
+						"upstream": "https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-linux-amd64.tar.gz",
+						"upstreamCheck": "sha256 digest of the GitHub release asset (axllent/mailpit v1.34.1)"
+					}
+				},
+				"hashes": {
+					"sha256": "018fb5d931f8d3725ea46839622fcb89ab2440a104186c7f410a74ada04895cc",
+					"sha512": "319b3d560118df1b5ca9bc05e1b52f6ebc12d92952f4f7b82f26c73b6ad5d6cb658ba4a41f2da4959195f7c4d5668a2e1ba8de1ec9507d26595cd6cb7e042fa8"
+				},
+				"length": 11248300
+			},
+			"mailpit/1.34.1/linux-arm64/mailpit-linux-arm64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "mailpit",
+						"version": "1.34.1",
+						"os": "linux",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"binary": "mailpit",
+						"urls": [
+							"https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-linux-arm64.tar.gz"
+						],
+						"upstream": "https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-linux-arm64.tar.gz",
+						"upstreamCheck": "sha256 digest of the GitHub release asset (axllent/mailpit v1.34.1)"
+					}
+				},
+				"hashes": {
+					"sha256": "0561a0dd94fa42836854c10eaadce02d176e8ff0cbfb556243d92ccc5dbf473b",
+					"sha512": "f212cdda6104623b1f63a946b38c04f2a890730c9e9f959302c6106a40f2d1b2072c03cbf86e000e0f839fc99a74c95160913ce4ae15b190a6762a6a01dd8270"
+				},
+				"length": 10274924
+			},
+			"mailpit/1.34.1/windows-amd64/mailpit-windows-amd64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "mailpit",
+						"version": "1.34.1",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "zip",
+						"strip": true,
+						"binary": "mailpit",
+						"urls": [
+							"https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-windows-amd64.zip"
+						],
+						"upstream": "https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-windows-amd64.zip",
+						"upstreamCheck": "sha256 digest of the GitHub release asset (axllent/mailpit v1.34.1)"
+					}
+				},
+				"hashes": {
+					"sha256": "6a562cb4d37d5806fa024e0614de7513e0b132934d47bd9b249bed1ff31eced3",
+					"sha512": "2960a0e920c9098de526f1afe5308954ff3ad10369a3cbbb2f0d122cb8dd39a904a48cb9b14024d5880dff66d631fd5ee8b7f667df92bb7fd7c6ec1db8bff587"
+				},
+				"length": 11348991
+			},
+			"meilisearch/1.59.0/darwin-amd64/meilisearch-macos-amd64": {
+				"custom": {
+					"marsa": {
+						"component": "meilisearch",
+						"version": "1.59.0",
+						"os": "darwin",
+						"arch": "amd64",
+						"format": "bin",
+						"binary": "meilisearch",
+						"urls": [
+							"https://github.com/meilisearch/meilisearch/releases/download/v1.59.0/meilisearch-macos-amd64"
+						],
+						"upstream": "https://github.com/meilisearch/meilisearch/releases/download/v1.59.0/meilisearch-macos-amd64",
+						"upstreamCheck": "sha256 digest of the GitHub release asset (meilisearch/meilisearch v1.59.0)"
+					}
+				},
+				"hashes": {
+					"sha256": "555e137586973d0fb92cc5c6ce4d11a5ab738361f47a7f100c00721e0fd33c53",
+					"sha512": "c42794cf1f7190ccce566638236f7d02beb895094c285df590b8c18287cf494494da5830b6da606f26eda04db8d56d86aae9a83b9a5332ef9a6224579afea320"
+				},
+				"length": 351443432
+			},
+			"meilisearch/1.59.0/darwin-arm64/meilisearch-macos-apple-silicon": {
+				"custom": {
+					"marsa": {
+						"component": "meilisearch",
+						"version": "1.59.0",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "bin",
+						"binary": "meilisearch",
+						"urls": [
+							"https://github.com/meilisearch/meilisearch/releases/download/v1.59.0/meilisearch-macos-apple-silicon"
+						],
+						"upstream": "https://github.com/meilisearch/meilisearch/releases/download/v1.59.0/meilisearch-macos-apple-silicon",
+						"upstreamCheck": "sha256 digest of the GitHub release asset (meilisearch/meilisearch v1.59.0)"
+					}
+				},
+				"hashes": {
+					"sha256": "2a6c4dda0fcb3645bda7c5f02e90e3ce8c36f695bb01c8124bed8c2d7da12085",
+					"sha512": "a1f22da2f8153c2b0a9bf725107494455c42b759cb339d02ed1a94bdc4a7677bc917a228523131db14c5fe7bf45010aac4d0955edc27e386b98b8b0008890b3f"
+				},
+				"length": 348741728
+			},
+			"meilisearch/1.59.0/linux-amd64/meilisearch-linux-amd64": {
+				"custom": {
+					"marsa": {
+						"component": "meilisearch",
+						"version": "1.59.0",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "bin",
+						"binary": "meilisearch",
+						"urls": [
+							"https://github.com/meilisearch/meilisearch/releases/download/v1.59.0/meilisearch-linux-amd64"
+						],
+						"upstream": "https://github.com/meilisearch/meilisearch/releases/download/v1.59.0/meilisearch-linux-amd64",
+						"upstreamCheck": "sha256 digest of the GitHub release asset (meilisearch/meilisearch v1.59.0)"
+					}
+				},
+				"hashes": {
+					"sha256": "12c6169aea785dca2b3d8ae75299e05a840c45cf385b5615e974c33da5f63e8b",
+					"sha512": "f8b353d72e9394e59bc7f3c341ee123ad62fd49aa070d9311d7b873e45e5b5bee3daaf59fdc1db74c87c3bae3f04291cdede78b61f148e270306ca0b30561948"
+				},
+				"length": 357509544
+			},
+			"meilisearch/1.59.0/linux-arm64/meilisearch-linux-aarch64": {
+				"custom": {
+					"marsa": {
+						"component": "meilisearch",
+						"version": "1.59.0",
+						"os": "linux",
+						"arch": "arm64",
+						"format": "bin",
+						"binary": "meilisearch",
+						"urls": [
+							"https://github.com/meilisearch/meilisearch/releases/download/v1.59.0/meilisearch-linux-aarch64"
+						],
+						"upstream": "https://github.com/meilisearch/meilisearch/releases/download/v1.59.0/meilisearch-linux-aarch64",
+						"upstreamCheck": "sha256 digest of the GitHub release asset (meilisearch/meilisearch v1.59.0)"
+					}
+				},
+				"hashes": {
+					"sha256": "657841931d4b6d944e74010eab586e9f3ef59398d1e001665aaf95e68f599e30",
+					"sha512": "ce374dfecd0314f22f2df196203bdddba8faada89151aae56d1686563f98ce76fed58e56c879d554e837080569ed566d965eb70cdb9e40ad7ee706ef687aab50"
+				},
+				"length": 351123856
+			},
+			"meilisearch/1.59.0/windows-amd64/meilisearch-windows-amd64.exe": {
+				"custom": {
+					"marsa": {
+						"component": "meilisearch",
+						"version": "1.59.0",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "bin",
+						"binary": "meilisearch",
+						"urls": [
+							"https://github.com/meilisearch/meilisearch/releases/download/v1.59.0/meilisearch-windows-amd64.exe"
+						],
+						"upstream": "https://github.com/meilisearch/meilisearch/releases/download/v1.59.0/meilisearch-windows-amd64.exe",
+						"upstreamCheck": "sha256 digest of the GitHub release asset (meilisearch/meilisearch v1.59.0)"
+					}
+				},
+				"hashes": {
+					"sha256": "3cb7767a8bd6cfc83270fe7f01abdbc0159cac5e1ada6446aa2e9d51a3b54868",
+					"sha512": "79c25e1cc2101875cf3c3b9f5564bfd415d0cedf12067237f214e7dfe6944498dc2b24a9b1a8c6fedfd1f8ff088f21d495bea7d06fc9d8015b6bbfebb7e79ab9"
+				},
+				"length": 353376768
+			},
+			"mongodb/7.0.48/darwin-amd64/mongodb-macos-x86_64-7.0.48.tgz": {
+				"custom": {
+					"marsa": {
+						"component": "mongodb",
+						"version": "7.0.48",
+						"os": "darwin",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://fastdl.mongodb.org/osx/mongodb-macos-x86_64-7.0.48.tgz"
+						],
+						"upstream": "https://fastdl.mongodb.org/osx/mongodb-macos-x86_64-7.0.48.tgz",
+						"upstreamCheck": "sha256 from MongoDB full.json = published .sha256 (upstream-only, not re-hosted)"
+					}
+				},
+				"hashes": {
+					"sha256": "990d743ac6c405e0a2713bd5ffc01966b3349a910dbf0ced05eb37484c40e54f",
+					"sha512": "4be6f9b57ecd1375bbb7ad29570a3b74ce35904c8f6089580550cc8f2ec9f0c30e744842c5f2e98cfaa36a4352cf8d8eae1a84ae3e20e6e8469546fa89f898d5"
+				},
+				"length": 76362466
+			},
+			"mongodb/7.0.48/darwin-arm64/mongodb-macos-arm64-7.0.48.tgz": {
+				"custom": {
+					"marsa": {
+						"component": "mongodb",
+						"version": "7.0.48",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://fastdl.mongodb.org/osx/mongodb-macos-arm64-7.0.48.tgz"
+						],
+						"upstream": "https://fastdl.mongodb.org/osx/mongodb-macos-arm64-7.0.48.tgz",
+						"upstreamCheck": "sha256 from MongoDB full.json = published .sha256 (upstream-only, not re-hosted)"
+					}
+				},
+				"hashes": {
+					"sha256": "e276808c384259de99c39163147d8814f2b42e39ee1283cada29a8753fc3eb04",
+					"sha512": "e1f885b9b97606f2bdbbe8658f2502e2a152d6071cb2262d95f34bc18223f1b17b4a4c926a62c10a868af4171ae32e84b6c3eec1a6a03110e2c8049bb446df0e"
+				},
+				"length": 70804877
+			},
+			"mongodb/7.0.48/linux-amd64/mongodb-linux-x86_64-ubuntu2204-7.0.48.tgz": {
+				"custom": {
+					"marsa": {
+						"component": "mongodb",
+						"version": "7.0.48",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://fastdl.mongodb.org/linux/mongodb-linux-x86_64-ubuntu2204-7.0.48.tgz"
+						],
+						"upstream": "https://fastdl.mongodb.org/linux/mongodb-linux-x86_64-ubuntu2204-7.0.48.tgz",
+						"upstreamCheck": "sha256 from MongoDB full.json = published .sha256 (upstream-only, not re-hosted)"
+					}
+				},
+				"hashes": {
+					"sha256": "0412c4e1fad0ae2bb6503ba79c5bdcbd71b09c8a71e04f9173f28d40d101916b",
+					"sha512": "1ae7a8b673906e3819dd32cd0585c08770e0f02627dad56cfa44ca64d65b54bc867d27e58856e580e31a3754fd92915a53f75f57112178249355845191159d5e"
+				},
+				"length": 87260049
+			},
+			"mongodb/7.0.48/linux-arm64/mongodb-linux-aarch64-ubuntu2204-7.0.48.tgz": {
+				"custom": {
+					"marsa": {
+						"component": "mongodb",
+						"version": "7.0.48",
+						"os": "linux",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://fastdl.mongodb.org/linux/mongodb-linux-aarch64-ubuntu2204-7.0.48.tgz"
+						],
+						"upstream": "https://fastdl.mongodb.org/linux/mongodb-linux-aarch64-ubuntu2204-7.0.48.tgz",
+						"upstreamCheck": "sha256 from MongoDB full.json = published .sha256 (upstream-only, not re-hosted)"
+					}
+				},
+				"hashes": {
+					"sha256": "d29f05cc63488d0a646fb91b2745b4c20c9af63914a1fa4830434c21387bc23d",
+					"sha512": "6e27eed69b6703ce0bc9f255c7b7ae14d0e04917b44c4a6b014486aa929cbb312b7330a33b8b3ae0ea9913f73094eb1c6b3bca9a990a7936ad3f5ef2f907a46e"
+				},
+				"length": 82217589
+			},
+			"mongodb/7.0.48/windows-amd64/mongodb-windows-x86_64-7.0.48.zip": {
+				"custom": {
+					"marsa": {
+						"component": "mongodb",
+						"version": "7.0.48",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "zip",
+						"strip": true,
+						"urls": [
+							"https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-7.0.48.zip"
+						],
+						"upstream": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-7.0.48.zip",
+						"upstreamCheck": "sha256 from MongoDB full.json = published .sha256 (upstream-only, not re-hosted)"
+					}
+				},
+				"hashes": {
+					"sha256": "7f2e23e8bdd794fc89179d3e683726e75949020b3e690727a2faf1859df773ac",
+					"sha512": "90619a8ed712d2d39e791eb4c1f45966566b677911fe20f3c57197ded57f040de8eea8be7f4d478980b945b85ffffe1b44d255c465a21aa2c75b46035075a59e"
+				},
+				"length": 636894850
+			},
+			"mongodb/8.0.38/darwin-amd64/mongodb-macos-x86_64-8.0.38.tgz": {
+				"custom": {
+					"marsa": {
+						"component": "mongodb",
+						"version": "8.0.38",
+						"os": "darwin",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://fastdl.mongodb.org/osx/mongodb-macos-x86_64-8.0.38.tgz"
+						],
+						"upstream": "https://fastdl.mongodb.org/osx/mongodb-macos-x86_64-8.0.38.tgz",
+						"upstreamCheck": "sha256 from MongoDB full.json = published .sha256 (upstream-only, not re-hosted)"
+					}
+				},
+				"hashes": {
+					"sha256": "2ae70efb0aaa182477a96f5dc9062ec03d048cf98528d87c20328219020c14c1",
+					"sha512": "b623deb66833afcf13f990a187d85e6d249ff91ce5d25e92dd6fe0d00ce75cd40058d6dadfcaefc85a4df27b592827c206b9a4a4be4f8a078a82a73c1be5ac23"
+				},
+				"length": 88730304
+			},
+			"mongodb/8.0.38/darwin-arm64/mongodb-macos-arm64-8.0.38.tgz": {
+				"custom": {
+					"marsa": {
+						"component": "mongodb",
+						"version": "8.0.38",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://fastdl.mongodb.org/osx/mongodb-macos-arm64-8.0.38.tgz"
+						],
+						"upstream": "https://fastdl.mongodb.org/osx/mongodb-macos-arm64-8.0.38.tgz",
+						"upstreamCheck": "sha256 from MongoDB full.json = published .sha256 (upstream-only, not re-hosted)"
+					}
+				},
+				"hashes": {
+					"sha256": "5c372533187a7789b6b2f4d7856f0651557dfbed572dbe5f4c23f43578fc74df",
+					"sha512": "ca92f4684f82f927edd7098d9be93533852e74c1ff9a607110ef94bc266ef19036d3861141f491ea7e6300651494f3d4ff304a569f5298e8b13f3dedb0e8ec04"
+				},
+				"length": 81861720
+			},
+			"mongodb/8.0.38/linux-amd64/mongodb-linux-x86_64-ubuntu2204-8.0.38.tgz": {
+				"custom": {
+					"marsa": {
+						"component": "mongodb",
+						"version": "8.0.38",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://fastdl.mongodb.org/linux/mongodb-linux-x86_64-ubuntu2204-8.0.38.tgz"
+						],
+						"upstream": "https://fastdl.mongodb.org/linux/mongodb-linux-x86_64-ubuntu2204-8.0.38.tgz",
+						"upstreamCheck": "sha256 from MongoDB full.json = published .sha256 (upstream-only, not re-hosted)"
+					}
+				},
+				"hashes": {
+					"sha256": "760c1e5d34e694392c3f94cf417204ba7c24a157d0617f356ba74f93d5f09cd2",
+					"sha512": "415c788cc99a9bd935f2525755d47f188da95ef3f72f9f853e4c7daa27a5f469899af7796833c387956e051e773426e68f71bab51c0e14572dfb2c29d0d6d4fc"
+				},
+				"length": 105803472
+			},
+			"mongodb/8.0.38/linux-arm64/mongodb-linux-aarch64-ubuntu2204-8.0.38.tgz": {
+				"custom": {
+					"marsa": {
+						"component": "mongodb",
+						"version": "8.0.38",
+						"os": "linux",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://fastdl.mongodb.org/linux/mongodb-linux-aarch64-ubuntu2204-8.0.38.tgz"
+						],
+						"upstream": "https://fastdl.mongodb.org/linux/mongodb-linux-aarch64-ubuntu2204-8.0.38.tgz",
+						"upstreamCheck": "sha256 from MongoDB full.json = published .sha256 (upstream-only, not re-hosted)"
+					}
+				},
+				"hashes": {
+					"sha256": "7748067ac32f03afd9b81297f0830f18b597d14a2212e180299f931d84a9fad7",
+					"sha512": "94013ac0d003289e044edf2a7d458e3d9e2cf303717307b13aff632eb42dde75debadd3e976818aeff380bc00b9f665f6016e6fa51a4ec5ece75b3acf426f1b2"
+				},
+				"length": 99533414
+			},
+			"mongodb/8.0.38/windows-amd64/mongodb-windows-x86_64-8.0.38.zip": {
+				"custom": {
+					"marsa": {
+						"component": "mongodb",
+						"version": "8.0.38",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "zip",
+						"strip": true,
+						"urls": [
+							"https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.0.38.zip"
+						],
+						"upstream": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.0.38.zip",
+						"upstreamCheck": "sha256 from MongoDB full.json = published .sha256 (upstream-only, not re-hosted)"
+					}
+				},
+				"hashes": {
+					"sha256": "85147ae32f9bb9a2e5a0a3875b0ffcc4423ab7a49bc4f75cb4bbc9811883d3de",
+					"sha512": "e6de02df708b776f7c66d59126fea25c740fb033aebba4b0136f8d999ef8a154a636eea538b0a9385dfef878bd3062a173c6674feb3d21130da0d1fe007d3c38"
+				},
+				"length": 809171598
+			},
+			"mysql/8.0.40/darwin-amd64/mysql-8.0.40-macos14-x86_64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "mysql",
+						"version": "8.0.40",
+						"os": "darwin",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://cdn.mysql.com/archives/mysql-8.0/mysql-8.0.40-macos14-x86_64.tar.gz"
+						],
+						"upstream": "https://cdn.mysql.com/archives/mysql-8.0/mysql-8.0.40-macos14-x86_64.tar.gz",
+						"upstreamCheck": "pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "a416ee86e72f22089c41911bfee08be0d4dab3b816923be7b465f65df555b36d",
+					"sha512": "09e6316a2da3131d48d36ecfdcb693aa56c112591f9e94c7ef7f8b8cab68264b3866da1c01886ad0bbb2ff3f8e3d000e398de5986e3d688bba60979ed4d72fd6"
+				},
+				"length": 173573401
+			},
+			"mysql/8.0.40/darwin-arm64/mysql-8.0.40-macos14-arm64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "mysql",
+						"version": "8.0.40",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://cdn.mysql.com/archives/mysql-8.0/mysql-8.0.40-macos14-arm64.tar.gz"
+						],
+						"upstream": "https://cdn.mysql.com/archives/mysql-8.0/mysql-8.0.40-macos14-arm64.tar.gz",
+						"upstreamCheck": "pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "a0b8449c19ef59ca688c93ffd89d42f5d78abe6cc136c0d754c6ccb3b202fb9a",
+					"sha512": "1cfe98f67c3e98618b77f136cbd60b7dcb21f6aa5712f4d2a92b6141e543cdee87857242877f9abca0d29c51c9c4d20ad5ff9c1c8ac59e56df8e81aea4875afa"
+				},
+				"length": 169081483
+			},
+			"mysql/8.0.40/linux-amd64/mysql-8.0.40-linux-glibc2.28-x86_64.tar.xz": {
+				"custom": {
+					"marsa": {
+						"component": "mysql",
+						"version": "8.0.40",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "tar.xz",
+						"strip": true,
+						"urls": [
+							"https://cdn.mysql.com/archives/mysql-8.0/mysql-8.0.40-linux-glibc2.28-x86_64.tar.xz"
+						],
+						"upstream": "https://cdn.mysql.com/archives/mysql-8.0/mysql-8.0.40-linux-glibc2.28-x86_64.tar.xz",
+						"upstreamCheck": "pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "abe1cfcf27a48bc17bbff9279346f3e2867d452c10ce6c2cb5ac05dd04389e80",
+					"sha512": "e8bea54e3129850ac8884dad43adbca990479211b193526e8712e44d9d7784de804b15c9a0e8e73eaf11531d2b2f6dab471bf8495287f1d2f7c57cb77d7dbc12"
+				},
+				"length": 879080132
+			},
+			"mysql/8.0.40/linux-arm64/mysql-8.0.40-linux-glibc2.28-aarch64.tar.xz": {
+				"custom": {
+					"marsa": {
+						"component": "mysql",
+						"version": "8.0.40",
+						"os": "linux",
+						"arch": "arm64",
+						"format": "tar.xz",
+						"strip": true,
+						"urls": [
+							"https://cdn.mysql.com/archives/mysql-8.0/mysql-8.0.40-linux-glibc2.28-aarch64.tar.xz"
+						],
+						"upstream": "https://cdn.mysql.com/archives/mysql-8.0/mysql-8.0.40-linux-glibc2.28-aarch64.tar.xz",
+						"upstreamCheck": "pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "b13a3462db3a3557e7e657a1a9d5d4e9ce8468a9c43d1b6df23ec174e1492d24",
+					"sha512": "a524dc0170e0be1e31c20e2f6d0711b56d470ad0082a9803be3eb00ba74d5a3d47e28d527f979572a2d295adce79e4ba9a172f141ab143aca1409592a61b3066"
+				},
+				"length": 865953364
+			},
+			"mysql/8.0.40/windows-amd64/mysql-8.0.40-winx64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "mysql",
+						"version": "8.0.40",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "zip",
+						"strip": true,
+						"urls": [
+							"https://cdn.mysql.com/archives/mysql-8.0/mysql-8.0.40-winx64.zip"
+						],
+						"upstream": "https://cdn.mysql.com/archives/mysql-8.0/mysql-8.0.40-winx64.zip",
+						"upstreamCheck": "pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "7c3f1c09ba1b4a82df32a8d889533fceaf2692383e386a04ee708a12de66f129",
+					"sha512": "6247f6e281f3910a54d2ee9a582091f72c17040c6f91de92c1725ef8549891fbad74d4a946f431eed629ab3dca1e51d15724b4684c625d4fb2d05407bdde6869"
+				},
+				"length": 243740050
+			},
+			"mysql/8.4.3/darwin-amd64/mysql-8.4.3-macos14-x86_64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "mysql",
+						"version": "8.4.3",
+						"os": "darwin",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://cdn.mysql.com/archives/mysql-8.4/mysql-8.4.3-macos14-x86_64.tar.gz"
+						],
+						"upstream": "https://cdn.mysql.com/archives/mysql-8.4/mysql-8.4.3-macos14-x86_64.tar.gz",
+						"upstreamCheck": "pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "b690dfaad2108889390d40df388c16453e345f69a77784444687e8e308855af6",
+					"sha512": "74f160ad96d4e590cc8cba651b5abe2ce66c97b5ae05eb82fc975748aa5a129b117c2d770c0e78f9f33b5c049bd6f5c87e00859eb5516517eb3d57ff8eec9861"
+				},
+				"length": 168667303
+			},
+			"mysql/8.4.3/darwin-arm64/mysql-8.4.3-macos14-arm64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "mysql",
+						"version": "8.4.3",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://cdn.mysql.com/archives/mysql-8.4/mysql-8.4.3-macos14-arm64.tar.gz"
+						],
+						"upstream": "https://cdn.mysql.com/archives/mysql-8.4/mysql-8.4.3-macos14-arm64.tar.gz",
+						"upstreamCheck": "pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "af1af43030ac66b73dc2d5dcf645a61cdf9e7cf5404cf04bdf8e194447b0f153",
+					"sha512": "3a03c4080281f6822ce11a07e5b12e7b2eb783e1054cc095c8291cd26dd4315347999ee13f186d5238639d996c28ea79596ca337d8801aa381ef571e36755611"
+				},
+				"length": 164352132
+			},
+			"mysql/8.4.3/linux-amd64/mysql-8.4.3-linux-glibc2.28-x86_64.tar.xz": {
+				"custom": {
+					"marsa": {
+						"component": "mysql",
+						"version": "8.4.3",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "tar.xz",
+						"strip": true,
+						"urls": [
+							"https://cdn.mysql.com/archives/mysql-8.4/mysql-8.4.3-linux-glibc2.28-x86_64.tar.xz"
+						],
+						"upstream": "https://cdn.mysql.com/archives/mysql-8.4/mysql-8.4.3-linux-glibc2.28-x86_64.tar.xz",
+						"upstreamCheck": "pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "faf4b9b1a9df82927bdb8879c16102090866e56a8ac74c15dca79b5eefb63536",
+					"sha512": "49d1346d88ef54aff5fca74defcbd18816318af03eef000a236b0ab460da0bbe79737e4c5ca2f2ac4196eeb7c3bdf98d5c46d8377798a051d0c620397e83518c"
+				},
+				"length": 908299408
+			},
+			"mysql/8.4.3/linux-arm64/mysql-8.4.3-linux-glibc2.28-aarch64.tar.xz": {
+				"custom": {
+					"marsa": {
+						"component": "mysql",
+						"version": "8.4.3",
+						"os": "linux",
+						"arch": "arm64",
+						"format": "tar.xz",
+						"strip": true,
+						"urls": [
+							"https://cdn.mysql.com/archives/mysql-8.4/mysql-8.4.3-linux-glibc2.28-aarch64.tar.xz"
+						],
+						"upstream": "https://cdn.mysql.com/archives/mysql-8.4/mysql-8.4.3-linux-glibc2.28-aarch64.tar.xz",
+						"upstreamCheck": "pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "35337d72e230dd350bf66f579cc77804857024f1d6468fb149ad5650546d2167",
+					"sha512": "f8673263aa7256a41d3cf7242591ea511b7f1dff2d519931276410b8479714e94362a2e191526c3474c670504b9ef25f93a4f68a6f354e74ad6fa4f5ca15c82e"
+				},
+				"length": 897844816
+			},
+			"mysql/8.4.3/windows-amd64/mysql-8.4.3-winx64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "mysql",
+						"version": "8.4.3",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "zip",
+						"strip": true,
+						"urls": [
+							"https://cdn.mysql.com/archives/mysql-8.4/mysql-8.4.3-winx64.zip"
+						],
+						"upstream": "https://cdn.mysql.com/archives/mysql-8.4/mysql-8.4.3-winx64.zip",
+						"upstreamCheck": "pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "e401d0420486d91bd14eda7b6b449498007863ca340991e529adff4787352e7e",
+					"sha512": "a004c78ea7c719e73b337dda950136cda0a153c9e1c8fc040e1b7d56f6ff9fae00d49c52e7d8de95e4a534a0742539b06f32aa9526ec37962012662a19c33ae3"
+				},
+				"length": 259751071
+			},
+			"node/22.23.5/darwin-amd64/node-v22.23.5-darwin-x64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "node",
+						"version": "22.23.5",
+						"os": "darwin",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://nodejs.org/dist/v22.23.5/node-v22.23.5-darwin-x64.tar.gz"
+						],
+						"lts": "Jod",
+						"upstream": "https://nodejs.org/dist/v22.23.5/node-v22.23.5-darwin-x64.tar.gz",
+						"upstreamCheck": "SHASUMS256.txt signed by the Node.js release keys (gpg)"
+					}
+				},
+				"hashes": {
+					"sha256": "c53383238206b9ae4db23c5d8a63645e2e753bec8ab51a49cc81939aa64e9422",
+					"sha512": "08dde8aa57ac62e3da4b54701631f1cff199c345a19478ef523023501b1c207b768d1eb371e17a2d607c2b41755c080a0a11240312dd9cdc008b9319192a98dc"
+				},
+				"length": 51197448
+			},
+			"node/22.23.5/darwin-arm64/node-v22.23.5-darwin-arm64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "node",
+						"version": "22.23.5",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://nodejs.org/dist/v22.23.5/node-v22.23.5-darwin-arm64.tar.gz"
+						],
+						"lts": "Jod",
+						"upstream": "https://nodejs.org/dist/v22.23.5/node-v22.23.5-darwin-arm64.tar.gz",
+						"upstreamCheck": "SHASUMS256.txt signed by the Node.js release keys (gpg)"
+					}
+				},
+				"hashes": {
+					"sha256": "e7131995759b61a0170b646010d2ad35a5d37b4cb0d471f3e8317eac6f742f3d",
+					"sha512": "2c669966adb30c708ff77a4e08aae83b1a7f867e0da5e6e61b6b9eb5500130a6315bec3a5d5c224f779597e94a0a598c8d18d77ae4ac24876617a73c54cb26ee"
+				},
+				"length": 50004868
+			},
+			"node/22.23.5/linux-amd64/node-v22.23.5-linux-x64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "node",
+						"version": "22.23.5",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-x64.tar.gz"
+						],
+						"lts": "Jod",
+						"upstream": "https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-x64.tar.gz",
+						"upstreamCheck": "SHASUMS256.txt signed by the Node.js release keys (gpg)"
+					}
+				},
+				"hashes": {
+					"sha256": "c54118104acc524633b5abe106bbf44a53126ec8b4e5fa105cb92b5d7de8a1a1",
+					"sha512": "96d0591cc02dbf3268e3908b8d64681cb272de898994eef1c94c52bd4650f7711cbeed4f57443d3e9c2805fd90f9edaea16032dd6d7f933ab65a3cd9588eb6d9"
+				},
+				"length": 56856114
+			},
+			"node/22.23.5/linux-arm64/node-v22.23.5-linux-arm64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "node",
+						"version": "22.23.5",
+						"os": "linux",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-arm64.tar.gz"
+						],
+						"lts": "Jod",
+						"upstream": "https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-arm64.tar.gz",
+						"upstreamCheck": "SHASUMS256.txt signed by the Node.js release keys (gpg)"
+					}
+				},
+				"hashes": {
+					"sha256": "8bd3dc69eee8f3f226315a80d7d1d4faccf217a4c8fae500168ac2e38f3bdba3",
+					"sha512": "7609949c43da6bef06d453152ccaa31e993b737cc0276b4b9acaba9c5278a2d4613a3df42912a6bc0d7b6b42019d96ef86f0eb116c0b00099dfccecd28b30ecb"
+				},
+				"length": 56713682
+			},
+			"node/22.23.5/windows-amd64/node-v22.23.5-win-x64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "node",
+						"version": "22.23.5",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "zip",
+						"strip": true,
+						"urls": [
+							"https://nodejs.org/dist/v22.23.5/node-v22.23.5-win-x64.zip"
+						],
+						"lts": "Jod",
+						"upstream": "https://nodejs.org/dist/v22.23.5/node-v22.23.5-win-x64.zip",
+						"upstreamCheck": "SHASUMS256.txt signed by the Node.js release keys (gpg)"
+					}
+				},
+				"hashes": {
+					"sha256": "4a191082e9706866830379d577d2cc8a50c776fcd9436a8d061b063ed0d9a0e3",
+					"sha512": "d2599b1e31274a1573db944d1860642ee433121b8ed368582133825ae9cf977c99b138b12d54f2e439f4b100aa79dc587ae927afa1efc02fbc3bde047e4f239f"
+				},
+				"length": 35630346
+			},
+			"node/24.23.0/darwin-amd64/node-v24.23.0-darwin-x64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "node",
+						"version": "24.23.0",
+						"os": "darwin",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://nodejs.org/dist/v24.23.0/node-v24.23.0-darwin-x64.tar.gz"
+						],
+						"lts": "Krypton",
+						"upstream": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-darwin-x64.tar.gz",
+						"upstreamCheck": "SHASUMS256.txt signed by the Node.js release keys (gpg)"
+					}
+				},
+				"hashes": {
+					"sha256": "fea7684ed898b204119a840a8283e7062eb61c5a185c1965996d2ebfc36ef666",
+					"sha512": "fe8aaa91c78ae4bad2de279268b6cd483b65d51a8e73cc6c613f0cf2097de40561210a53e84150e6a581f215874143ba795b57bfbcfe89e6f13fb3e2c47a6903"
+				},
+				"length": 54567909
+			},
+			"node/24.23.0/darwin-arm64/node-v24.23.0-darwin-arm64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "node",
+						"version": "24.23.0",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://nodejs.org/dist/v24.23.0/node-v24.23.0-darwin-arm64.tar.gz"
+						],
+						"lts": "Krypton",
+						"upstream": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-darwin-arm64.tar.gz",
+						"upstreamCheck": "SHASUMS256.txt signed by the Node.js release keys (gpg)"
+					}
+				},
+				"hashes": {
+					"sha256": "fceeebf57c1f4f18aa6aa92114e60e3a55fa8a31210fffac52a2886b24a957c6",
+					"sha512": "723f6b28cff7e3d9e34e76ea11986d77aea04c8afc986331a86099c5ce211c3c56641e11a76c6f1149ad9767f4e13fd2e37174a649cecb530cae8113165e5c64"
+				},
+				"length": 53173205
+			},
+			"node/24.23.0/linux-amd64/node-v24.23.0-linux-x64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "node",
+						"version": "24.23.0",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-x64.tar.gz"
+						],
+						"lts": "Krypton",
+						"upstream": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-x64.tar.gz",
+						"upstreamCheck": "SHASUMS256.txt signed by the Node.js release keys (gpg)"
+					}
+				},
+				"hashes": {
+					"sha256": "87245483164e626bcc267117435d5642609c53df37a26cc51d9545cc9956b49a",
+					"sha512": "af9285689d0eafc100251271bae027c65fac8a1b7c82bed3c7790daa50d92398ab383629fe03fc24b0fd7f1be8177853835f50c2bf5b075a2394005ac6f1160b"
+				},
+				"length": 58497812
+			},
+			"node/24.23.0/linux-arm64/node-v24.23.0-linux-arm64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "node",
+						"version": "24.23.0",
+						"os": "linux",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-arm64.tar.gz"
+						],
+						"lts": "Krypton",
+						"upstream": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-arm64.tar.gz",
+						"upstreamCheck": "SHASUMS256.txt signed by the Node.js release keys (gpg)"
+					}
+				},
+				"hashes": {
+					"sha256": "bf65da170e4379961830989f2ae8e56cc537797ff836568da955ea66a267a7fd",
+					"sha512": "de46fd4a382ede6eb5e249fbc95e093b25e59cf62069e421a72998ca5b922249b83b7cd6a87fd4c2105d9f8808272fb174441077a996ec8dc692a446e21ba010"
+				},
+				"length": 58175392
+			},
+			"node/24.23.0/windows-amd64/node-v24.23.0-win-x64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "node",
+						"version": "24.23.0",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "zip",
+						"strip": true,
+						"urls": [
+							"https://nodejs.org/dist/v24.23.0/node-v24.23.0-win-x64.zip"
+						],
+						"lts": "Krypton",
+						"upstream": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-win-x64.zip",
+						"upstreamCheck": "SHASUMS256.txt signed by the Node.js release keys (gpg)"
+					}
+				},
+				"hashes": {
+					"sha256": "7f8cb5585b380e593928948c25f94dedea987f5f5a8d51fbbf3b2a1511cc8772",
+					"sha512": "309365cf960b3772e57ef98ea866341593def36506d3df4b23df7f6acfa5a225ef9e6d5d9dfa986dc00766a55e8253519f3294e66bd7d77139b622490516b43a"
+				},
+				"length": 37837704
+			},
+			"node/26.14.0/darwin-amd64/node-v26.14.0-darwin-x64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "node",
+						"version": "26.14.0",
+						"os": "darwin",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-x64.tar.gz"
+						],
+						"lts": "Lithium",
+						"upstream": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-x64.tar.gz",
+						"upstreamCheck": "SHASUMS256.txt signed by the Node.js release keys (gpg)"
+					}
+				},
+				"hashes": {
+					"sha256": "beb83702da2b17cef03a9b714ece776ccdc4cc424c21d6403e4f5d12d9a74ce8",
+					"sha512": "faafbdc4ba15aaca150a9cc8a8c0cd9c505ad3bf340ff6361a4140854cb794e3af6ae53ad8d94e76db3a8fadfece10da3ab4c9e8fa729377f79f7101e09d0a6b"
+				},
+				"length": 59814130
+			},
+			"node/26.14.0/darwin-arm64/node-v26.14.0-darwin-arm64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "node",
+						"version": "26.14.0",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-arm64.tar.gz"
+						],
+						"lts": "Lithium",
+						"upstream": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-arm64.tar.gz",
+						"upstreamCheck": "SHASUMS256.txt signed by the Node.js release keys (gpg)"
+					}
+				},
+				"hashes": {
+					"sha256": "1c65aaa7d4f1a86e3448f09c536ea45f6e23e2ef472390eee080e9a8deb9a1fe",
+					"sha512": "6903857adff3fd9d1698caa10dfab5272db66d3954c8b52f3309c64e68df5c4bd6f94a0a56ea76dd0566878c83ea28e18f9cbb219c809793ab08ff1d2e7ce409"
+				},
+				"length": 58318372
+			},
+			"node/26.14.0/linux-amd64/node-v26.14.0-linux-x64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "node",
+						"version": "26.14.0",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-x64.tar.gz"
+						],
+						"lts": "Lithium",
+						"upstream": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-x64.tar.gz",
+						"upstreamCheck": "SHASUMS256.txt signed by the Node.js release keys (gpg)"
+					}
+				},
+				"hashes": {
+					"sha256": "a7fa9204c3f21869de0e3e6658ad8fbd119ade99de373d5791c3b72a7f34341c",
+					"sha512": "72a0d9b440aa2b28b16526468d0e719160f4f6b6bb75d50c9caa8141ce3e74b802bead102766f537524cc1675356e36bc38f4eb5862f3d3782b2efe6c644dc1f"
+				},
+				"length": 63855950
+			},
+			"node/26.14.0/linux-arm64/node-v26.14.0-linux-arm64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "node",
+						"version": "26.14.0",
+						"os": "linux",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-arm64.tar.gz"
+						],
+						"lts": "Lithium",
+						"upstream": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-arm64.tar.gz",
+						"upstreamCheck": "SHASUMS256.txt signed by the Node.js release keys (gpg)"
+					}
+				},
+				"hashes": {
+					"sha256": "206121672327663b8b41d73a3a72bd412f4e5d336aad55cbdb3abe4af06787c7",
+					"sha512": "01cbe524b2a8c40d8d047fc7f6f635ca7cdbe969e606789f4caec2eb0144875c50a16530d398f755224aace3aec8f0f3ab5cd9246d11fcc557cefdae07c0b35f"
+				},
+				"length": 63136600
+			},
+			"node/26.14.0/windows-amd64/node-v26.14.0-win-x64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "node",
+						"version": "26.14.0",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "zip",
+						"strip": true,
+						"urls": [
+							"https://nodejs.org/dist/v26.14.0/node-v26.14.0-win-x64.zip"
+						],
+						"lts": "Lithium",
+						"upstream": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-win-x64.zip",
+						"upstreamCheck": "SHASUMS256.txt signed by the Node.js release keys (gpg)"
+					}
+				},
+				"hashes": {
+					"sha256": "3a86e25cddbf8d669289f91130c59ba6b0d4a0f4726a5a1d85f26ea50806920c",
+					"sha512": "d9f5aa78059adcc1555d3547dd596f23df62956cfa8b69b7818326e8c713c510b13ab5c8d967b5a71f7cf573e6a62cd197e1c0d09b632e7f7cf6dec4ca9338ab"
+				},
+				"length": 41097160
+			},
+			"php-ext/8.1/mongodb/php_mongodb-2.1.4-8.1-nts-vs16-x64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "php-ext-8.1",
+						"version": "2.1.4",
+						"os": "windows",
+						"arch": "amd64",
+						"variant": "mongodb",
+						"format": "zip",
+						"urls": [
+							"https://downloads.php.net/~windows/pecl/releases/mongodb/2.1.4/php_mongodb-2.1.4-8.1-nts-vs16-x64.zip"
+						],
+						"upstream": "https://downloads.php.net/~windows/pecl/releases/mongodb/2.1.4/php_mongodb-2.1.4-8.1-nts-vs16-x64.zip",
+						"upstreamCheck": "pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "2f8d8ba5ea4bb3fdfc5c1f9c9c4a38a7c8165eeb5700c32bfdfb9f774b7848a8",
+					"sha512": "a17e13e816e243942906fe080ef0be8840c435df2b90e0d08b541c61eeb8b9d50596c9a43a92b59062819b1384a0822cf40e8c7632bca53de6015b1344ccdd5f"
+				},
+				"length": 3096704
+			},
+			"php-ext/8.1/xdebug/php_xdebug-3.5.3-8.1-nts-vs16-x64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "php-ext-8.1",
+						"version": "3.5.3",
+						"os": "windows",
+						"arch": "amd64",
+						"variant": "xdebug",
+						"format": "zip",
+						"urls": [
+							"https://downloads.php.net/~windows/pecl/releases/xdebug/3.5.3/php_xdebug-3.5.3-8.1-nts-vs16-x64.zip"
+						],
+						"upstream": "https://downloads.php.net/~windows/pecl/releases/xdebug/3.5.3/php_xdebug-3.5.3-8.1-nts-vs16-x64.zip",
+						"upstreamCheck": "pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "c34f067dc09d42146ad0d0662380714d476eda7afc51da2547de67223ab8c2cc",
+					"sha512": "b43e43827713f6f76e747f0322b3e5ea38d1da870ec465ab00706fe14ed442a527aa173bda62f01bb43868bdd3432ad406d687687435dae0552b1ee9bff3c706"
+				},
+				"length": 614429
+			},
+			"php-ext/8.2/mongodb/php_mongodb-2.1.4-8.2-nts-vs16-x64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "php-ext-8.2",
+						"version": "2.1.4",
+						"os": "windows",
+						"arch": "amd64",
+						"variant": "mongodb",
+						"format": "zip",
+						"urls": [
+							"https://downloads.php.net/~windows/pecl/releases/mongodb/2.1.4/php_mongodb-2.1.4-8.2-nts-vs16-x64.zip"
+						],
+						"upstream": "https://downloads.php.net/~windows/pecl/releases/mongodb/2.1.4/php_mongodb-2.1.4-8.2-nts-vs16-x64.zip",
+						"upstreamCheck": "pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "84b18a275b3eb3c4c46782504de000b031fae1f11f3761d26a935b66ca60ebaf",
+					"sha512": "68642d2db455932b6724e590c101109499a1e6e9629fdb6d42dfeb3734941a239b03252d13949cd40bf1f4baba56f05f9fbf98f4710714db5ea094867c8bfa0b"
+				},
+				"length": 3108367
+			},
+			"php-ext/8.2/xdebug/php_xdebug-3.5.3-8.2-nts-vs16-x64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "php-ext-8.2",
+						"version": "3.5.3",
+						"os": "windows",
+						"arch": "amd64",
+						"variant": "xdebug",
+						"format": "zip",
+						"urls": [
+							"https://downloads.php.net/~windows/pecl/releases/xdebug/3.5.3/php_xdebug-3.5.3-8.2-nts-vs16-x64.zip"
+						],
+						"upstream": "https://downloads.php.net/~windows/pecl/releases/xdebug/3.5.3/php_xdebug-3.5.3-8.2-nts-vs16-x64.zip",
+						"upstreamCheck": "pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "78b18873c20e6ac38bbda1b17e272db4ba0c47b1eb99a0179440bd0ea82d8f18",
+					"sha512": "a43e6bf1d437fdfbeccafe0c44cc8af83562269f59e784a5301caea1cfe8169d6871cf9b5e5622e6e2edbc93158b2df1fc9eb679ab1b74ad6e68ddcc1e53dd42"
+				},
+				"length": 624513
+			},
+			"php-ext/8.3/mongodb/php_mongodb-2.1.4-8.3-nts-vs16-x64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "php-ext-8.3",
+						"version": "2.1.4",
+						"os": "windows",
+						"arch": "amd64",
+						"variant": "mongodb",
+						"format": "zip",
+						"urls": [
+							"https://downloads.php.net/~windows/pecl/releases/mongodb/2.1.4/php_mongodb-2.1.4-8.3-nts-vs16-x64.zip"
+						],
+						"upstream": "https://downloads.php.net/~windows/pecl/releases/mongodb/2.1.4/php_mongodb-2.1.4-8.3-nts-vs16-x64.zip",
+						"upstreamCheck": "pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "141cc51a3e02c44950d1e40f716aa098b70860180202ebfc5696080f3f7923d0",
+					"sha512": "0a8a6875c6e3f6eac0d6c3bf12d1a4b1fa27c824385d15decf1d9a155e56b104c980e7eb0e1a52e0fb966c9f1469a4182312879b987095de6904b3b870b1d2b8"
+				},
+				"length": 3112451
+			},
+			"php-ext/8.3/xdebug/php_xdebug-3.5.3-8.3-nts-vs16-x64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "php-ext-8.3",
+						"version": "3.5.3",
+						"os": "windows",
+						"arch": "amd64",
+						"variant": "xdebug",
+						"format": "zip",
+						"urls": [
+							"https://downloads.php.net/~windows/pecl/releases/xdebug/3.5.3/php_xdebug-3.5.3-8.3-nts-vs16-x64.zip"
+						],
+						"upstream": "https://downloads.php.net/~windows/pecl/releases/xdebug/3.5.3/php_xdebug-3.5.3-8.3-nts-vs16-x64.zip",
+						"upstreamCheck": "pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "9883a4361e2f7208ea15b6dbc66f346f2bb5b9a168384f37c5433833c7420ccd",
+					"sha512": "93e0fa097769f222e6819a3db4a74189759957ce60a1688cc125e7796e2928dbc258e00d683f688538d348d4e1dfcf82dbbaae8f4a2227c0fbd53f82747c334e"
+				},
+				"length": 621944
+			},
+			"php-ext/8.4/mongodb/php_mongodb-2.1.4-8.4-nts-vs17-x64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "php-ext-8.4",
+						"version": "2.1.4",
+						"os": "windows",
+						"arch": "amd64",
+						"variant": "mongodb",
+						"format": "zip",
+						"urls": [
+							"https://downloads.php.net/~windows/pecl/releases/mongodb/2.1.4/php_mongodb-2.1.4-8.4-nts-vs17-x64.zip"
+						],
+						"upstream": "https://downloads.php.net/~windows/pecl/releases/mongodb/2.1.4/php_mongodb-2.1.4-8.4-nts-vs17-x64.zip",
+						"upstreamCheck": "pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "e6eb64994f7fc02237bad9d2a4424844fcc21490f70cfe52b2bec336b95fd1ea",
+					"sha512": "0366f9668dba2dfa6528ca9866ca616a074cd70be2eaecc1a8fbedaea60e7084bd204c22100fd21127ccd490e65f0390c77764e960849a33e172cc2d7478dd3c"
+				},
+				"length": 4560158
+			},
+			"php-ext/8.4/xdebug/php_xdebug-3.5.3-8.4-nts-vs17-x64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "php-ext-8.4",
+						"version": "3.5.3",
+						"os": "windows",
+						"arch": "amd64",
+						"variant": "xdebug",
+						"format": "zip",
+						"urls": [
+							"https://downloads.php.net/~windows/pecl/releases/xdebug/3.5.3/php_xdebug-3.5.3-8.4-nts-vs17-x64.zip"
+						],
+						"upstream": "https://downloads.php.net/~windows/pecl/releases/xdebug/3.5.3/php_xdebug-3.5.3-8.4-nts-vs17-x64.zip",
+						"upstreamCheck": "pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "0d8bfc5524343f89caf66f400e63e8bd83fc84dec885b053ec8aabe8945418f4",
+					"sha512": "573ad5f11db62d686ccfcea5d9e2a8f3e41690e4c88c4e553e552d998bc263de540b36c19bd199fceea413d4727426551cd63fb43ed54481b5bd4be51fc603de"
+				},
+				"length": 847584
+			},
+			"php-ext/8.5/mongodb/php_mongodb-2.1.4-8.5-nts-vs17-x64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "php-ext-8.5",
+						"version": "2.1.4",
+						"os": "windows",
+						"arch": "amd64",
+						"variant": "mongodb",
+						"format": "zip",
+						"urls": [
+							"https://downloads.php.net/~windows/pecl/releases/mongodb/2.1.4/php_mongodb-2.1.4-8.5-nts-vs17-x64.zip"
+						],
+						"upstream": "https://downloads.php.net/~windows/pecl/releases/mongodb/2.1.4/php_mongodb-2.1.4-8.5-nts-vs17-x64.zip",
+						"upstreamCheck": "pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "b646451a5ffe66771112c006a7818149f2862634a900f3347f799aa490a46704",
+					"sha512": "0c474c3279038e961ad212c9a939b4db15300cf1574fed22a028e6b47aa58d9319ebeb0c54406adcac012691283a3322fce30c90685432ec82c6fc8044192ff1"
+				},
+				"length": 4568088
+			},
+			"php-ext/8.5/xdebug/php_xdebug-3.5.3-8.5-nts-vs17-x64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "php-ext-8.5",
+						"version": "3.5.3",
+						"os": "windows",
+						"arch": "amd64",
+						"variant": "xdebug",
+						"format": "zip",
+						"urls": [
+							"https://downloads.php.net/~windows/pecl/releases/xdebug/3.5.3/php_xdebug-3.5.3-8.5-nts-vs17-x64.zip"
+						],
+						"upstream": "https://downloads.php.net/~windows/pecl/releases/xdebug/3.5.3/php_xdebug-3.5.3-8.5-nts-vs17-x64.zip",
+						"upstreamCheck": "pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "1085ff005c513757f428d3ab792a2d5ce007e382ffef9ef422de347d3bed830d",
+					"sha512": "4f1fe5bc07739d0027c5fa642716a83f8900be6ec985a65999d07b2dae2a615d0b9f997585bcfcac55a7b8ab82e9be7d7719a5e69d67a8623bbebeb933773baa"
+				},
+				"length": 841946
+			},
+			"php/7.4.33/windows-amd64/php-7.4.33-nts-Win32-vc15-x64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "7.4.33",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "zip",
+						"urls": [
+							"https://windows.php.net/downloads/releases/php-7.4.33-nts-Win32-vc15-x64.zip"
+						],
+						"upstream": "https://windows.php.net/downloads/releases/php-7.4.33-nts-Win32-vc15-x64.zip",
+						"upstreamCheck": "sha256 from windows.php.net/downloads/releases/releases.json"
+					}
+				},
+				"hashes": {
+					"sha256": "14ae3250d4447c8ccfc4c45a70d90adfbcd61e728d85f0be56a7ddf8f9c8aace",
+					"sha512": "61b86225ffe6d78a943909d76c52076bab2080da6e3ca66c08dc154c07f40cdcdc3b101243e03afc50266d1d793326ba8d4cdd67146c009ced5a7ad0ddea4d96"
+				},
+				"length": 26132214
+			},
+			"php/8.0.30/windows-amd64/php-8.0.30-nts-Win32-vs16-x64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.0.30",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "zip",
+						"urls": [
+							"https://windows.php.net/downloads/releases/php-8.0.30-nts-Win32-vs16-x64.zip"
+						],
+						"upstream": "https://windows.php.net/downloads/releases/php-8.0.30-nts-Win32-vs16-x64.zip",
+						"upstreamCheck": "sha256 from windows.php.net/downloads/releases/releases.json"
+					}
+				},
+				"hashes": {
+					"sha256": "dfb70498ffa2c617f2f655a155564697e3c9cca41709938fd1a5997d1d5b0785",
+					"sha512": "fc1d0997c1fe042ac3b7d6b139ca45cac095680592fb5791dafd11b930b8708c609ed1efe880fe724b6280ddefbdec2af3027fb0cede9a7df673d8e37ed8e46d"
+				},
+				"length": 26766957
+			},
+			"php/8.1.34/linux-amd64/php-8.1.34-linux-amd64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.1.34",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/570874d99d92f2f5f0e97dcec7295f3212463d8f6bfe0c235913ee6187cc7942.php-8.1.34-linux-amd64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "570874d99d92f2f5f0e97dcec7295f3212463d8f6bfe0c235913ee6187cc7942",
+					"sha512": "69d849864d6402c086c4d650e340dfe077f7530d1a6ab8b939e805e2f6534c1971db143f3ed253d3060e8770c19cb6c3bb5df78601c036f76fc931d8d14073d1"
+				},
+				"length": 78881792
+			},
+			"php/8.1.34/windows-amd64/php-8.1.34-nts-Win32-vs16-x64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.1.34",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "zip",
+						"urls": [
+							"https://windows.php.net/downloads/releases/php-8.1.34-nts-Win32-vs16-x64.zip"
+						],
+						"upstream": "https://windows.php.net/downloads/releases/php-8.1.34-nts-Win32-vs16-x64.zip",
+						"upstreamCheck": "sha256 from windows.php.net/downloads/releases/releases.json"
+					}
+				},
+				"hashes": {
+					"sha256": "9cfe246cb144076c16f5913a3ef88a474c3dd7e60f0f0c8bb95faf68674016cc",
+					"sha512": "a6e0faa6187438cdd394888a29cbf055e4abc6dafd30d3cfa85456241d533734ca23b9f50cf06f3863755da1d1cea842360289a513b268a909a5f15fba8b0fb2"
+				},
+				"length": 30822368
+			},
+			"php/8.2.36/darwin-amd64/php-8.2.36-darwin-amd64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.2.36",
+						"os": "darwin",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/e8811e2768655cc46b001d15517b2d18ae97998be291fb94b3f9e48540b639e6.php-8.2.36-darwin-amd64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "e8811e2768655cc46b001d15517b2d18ae97998be291fb94b3f9e48540b639e6",
+					"sha512": "a08ae33d1ed4919d516b2a0b4f90a1bce6cb39835aa9710feafd041ad175340a65747725ee71f405d0692ba5a6af3d67417a6182fe49ff7a1bc0c4a649eb7a61"
+				},
+				"length": 72801508
+			},
+			"php/8.2.36/darwin-arm64/php-8.2.36-darwin-arm64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.2.36",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/a3a9b9a9d7c8a301eb04a25a36341dec761c21f55a2de34bc8da316164d595f2.php-8.2.36-darwin-arm64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "a3a9b9a9d7c8a301eb04a25a36341dec761c21f55a2de34bc8da316164d595f2",
+					"sha512": "1c4d86e284faa564445cd0e2ad5f5d0089c2793b5d75005c02d9e6e5d69dafbc5a033c158729b5e010923b98d7880160a3e01c22647f29a6177d8010828f6f58"
+				},
+				"length": 71929766
+			},
+			"php/8.2.36/linux-amd64/php-8.2.36-linux-amd64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.2.36",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/5130b2c072a46e20c35e98b187046ce611a0213f6b4b77f1ef10f4154ae3106d.php-8.2.36-linux-amd64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "5130b2c072a46e20c35e98b187046ce611a0213f6b4b77f1ef10f4154ae3106d",
+					"sha512": "3704ed2e55c992e28b679148d8e8ace2e0cc0bec4513a50e09aa65071a82f256836ec256de4a3610eff68b4f5de6a4ae3c4b9b483a6e285f234c683a1bb45f39"
+				},
+				"length": 80041638
+			},
+			"php/8.2.36/windows-amd64/php-8.2.36-nts-Win32-vs16-x64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.2.36",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "zip",
+						"urls": [
+							"https://windows.php.net/downloads/releases/php-8.2.36-nts-Win32-vs16-x64.zip"
+						],
+						"upstream": "https://windows.php.net/downloads/releases/php-8.2.36-nts-Win32-vs16-x64.zip",
+						"upstreamCheck": "sha256 from windows.php.net/downloads/releases/releases.json"
+					}
+				},
+				"hashes": {
+					"sha256": "0b541b7e9db3c55b9324f3f1f30f084a340657d1b57ca4f7a3acaca6b2e8a799",
+					"sha512": "76a60ecac02ba11cdc6646d772906349de34c0ca43518cc90eb794cc0bdbd4660567296e7f225f90d3bbffcfcdc31df48e7c3b28f74e61c84acd556b36613783"
+				},
+				"length": 33785611
+			},
+			"php/8.3.37/darwin-amd64/php-8.3.37-darwin-amd64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.3.37",
+						"os": "darwin",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/ad8186ecaf3059aa4d9410e3152e0e6a1fe024d51852c261e376658a9bcfb837.php-8.3.37-darwin-amd64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "ad8186ecaf3059aa4d9410e3152e0e6a1fe024d51852c261e376658a9bcfb837",
+					"sha512": "0f300abcbb06bf37a6696f5a68aa435ec7659abee7a6bedffebd5ea45157a62ecdce428beacb342dcaa7061ec281820fe24952e4ffe927099ea508f3a570c7a7"
+				},
+				"length": 73024871
+			},
+			"php/8.3.37/darwin-arm64/php-8.3.37-darwin-arm64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.3.37",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/83acd5d930650ffeba8835446f57b041eb19675410cdab4a75fc0632dec3aca4.php-8.3.37-darwin-arm64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "83acd5d930650ffeba8835446f57b041eb19675410cdab4a75fc0632dec3aca4",
+					"sha512": "20c4d1ea2900acd92aec0e3da7932b12fdd28f160d4e8150c13035cde4c552aa463c3346eefabc34aa53a2c7b19e9524c35c53c56152cf5d53d6b697435972d6"
+				},
+				"length": 72147669
+			},
+			"php/8.3.37/linux-amd64/php-8.3.37-linux-amd64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.3.37",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/1732cc82266f22cd5c331127c0cf413c34f3debcb2a408cf1166f61f8b465881.php-8.3.37-linux-amd64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "1732cc82266f22cd5c331127c0cf413c34f3debcb2a408cf1166f61f8b465881",
+					"sha512": "39858b0cefbfaeffcabaa9109431fc7493cdb939677aa6ad31121973f8c553833ea8e1240492ab6d6f15272eb26c69fd1206366814c5262849dee1fb06a4623d"
+				},
+				"length": 80337434
+			},
+			"php/8.3.37/windows-amd64/php-8.3.37-nts-Win32-vs16-x64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.3.37",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "zip",
+						"urls": [
+							"https://windows.php.net/downloads/releases/php-8.3.37-nts-Win32-vs16-x64.zip"
+						],
+						"upstream": "https://windows.php.net/downloads/releases/php-8.3.37-nts-Win32-vs16-x64.zip",
+						"upstreamCheck": "sha256 from windows.php.net/downloads/releases/releases.json"
+					}
+				},
+				"hashes": {
+					"sha256": "38808a798485e1c0938dfcce7e942131415fc6c7834f83a5a85a4c4edb5539d6",
+					"sha512": "b63394fee8974d94318d00cc2eaddae8597725cb8ddf10d3b568bba4fe8973b43bf9b0cf3cc75f834cb3112ac09aa9a87b530fe66221c0567a31a83c1bbc3c26"
+				},
+				"length": 34185054
+			},
+			"php/8.4.28/darwin-amd64/php-8.4.28-darwin-amd64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.4.28",
+						"os": "darwin",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/ac1087784930c61e3e2db0345498b06ccd9f74e74a582c07a1ff5b781322af7f.php-8.4.28-darwin-amd64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "ac1087784930c61e3e2db0345498b06ccd9f74e74a582c07a1ff5b781322af7f",
+					"sha512": "8ad5a980913e94063c39a60c46fa00280256bc156b47a777ca79f39c61e106907912105d3a3b6484d26407a904e044c3a29dee65523828948317781580d5edc5"
+				},
+				"length": 74850771
+			},
+			"php/8.4.28/darwin-arm64/php-8.4.28-darwin-arm64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.4.28",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/46b6bc5f96fa96edf2ee3e11d6a82286bd882713c1a21021656519cf3442f231.php-8.4.28-darwin-arm64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "46b6bc5f96fa96edf2ee3e11d6a82286bd882713c1a21021656519cf3442f231",
+					"sha512": "34d4e5d722e5aeaf2eee8121deed9ba07de0e43bcc8c661a263d95ba86d09a128ffeebc326e8a7905cb214986d98edcd65ae278448ec8c40fc0de764ddea1cbd"
+				},
+				"length": 73484083
+			},
+			"php/8.4.28/linux-amd64/php-8.4.28-linux-amd64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.4.28",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/fa4226135753e58283bf83817d95bedad202a8c55ca92ad585ce8b54069ce77d.php-8.4.28-linux-amd64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "fa4226135753e58283bf83817d95bedad202a8c55ca92ad585ce8b54069ce77d",
+					"sha512": "41c92008363cc6c18625ad385888b5e3f4678b661750dc9d0d48b55c0e63c9488d41de6ee59156d04923accc02b03088c9ec5f91d6bc8b40d518c0c419b89d2d"
+				},
+				"length": 82702780
+			},
+			"php/8.4.28/windows-amd64/php-8.4.28-nts-Win32-vs17-x64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.4.28",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "zip",
+						"urls": [
+							"https://windows.php.net/downloads/releases/php-8.4.28-nts-Win32-vs17-x64.zip"
+						],
+						"upstream": "https://windows.php.net/downloads/releases/php-8.4.28-nts-Win32-vs17-x64.zip",
+						"upstreamCheck": "sha256 from windows.php.net/downloads/releases/releases.json"
+					}
+				},
+				"hashes": {
+					"sha256": "c1f9280588b7b6ad7b518969022f0b0175f106fab9d0639ad0e4ce7cd47ac1ed",
+					"sha512": "3ee0a0ef025ee0a197f16d16736f94b1d82078638bf345f036beae5dac0813d9a629c5f8791696248b96c1f4e93adf7838196051e73afd288c8bb1c81652ac10"
+				},
+				"length": 35384096
+			},
+			"php/8.5.13/darwin-amd64/php-8.5.13-darwin-amd64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.5.13",
+						"os": "darwin",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/bb5dca91ad93b4ebcca2c4f5d16a1ed6808b0c55a65aefb984e0c5b36617ffb7.php-8.5.13-darwin-amd64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "bb5dca91ad93b4ebcca2c4f5d16a1ed6808b0c55a65aefb984e0c5b36617ffb7",
+					"sha512": "e156e1b2189d3ac62c78fd6762a2c54586291b15dc78c21f931f11e170eee0604a92d8d18750e211e6091761b4b1efb098dec539daa1eea18fb160ba269a9279"
+				},
+				"length": 77720574
+			},
+			"php/8.5.13/darwin-arm64/php-8.5.13-darwin-arm64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.5.13",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/34a21ebc64245933d044cffe304d6254839d89c96fb97470bf999b430e4e80fc.php-8.5.13-darwin-arm64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "34a21ebc64245933d044cffe304d6254839d89c96fb97470bf999b430e4e80fc",
+					"sha512": "a402a10f6592afcf10042eb32b89281041a296d08d432a46d42cbab8e0ecaaafa2bff411a93befa634ec6ad209e802a58346fb5e09d5bd5aacb6567b541c31ed"
+				},
+				"length": 76639264
+			},
+			"php/8.5.13/linux-amd64/php-8.5.13-linux-amd64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.5.13",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://github.com/FlutterMaster12/marsa-dist/releases/download/php-builds-1/b00d53b8813d3121cef140433c0a36113d88fd1b3d5cb3de6e2f17287ecd650d.php-8.5.13-linux-amd64.tar.gz"
+						],
+						"upstream": "https://github.com/crazywhalecc/static-php-cli",
+						"upstreamCheck": "Marsa build; original package SHA256 matched; Laravel integration passed"
+					}
+				},
+				"hashes": {
+					"sha256": "b00d53b8813d3121cef140433c0a36113d88fd1b3d5cb3de6e2f17287ecd650d",
+					"sha512": "3dab4ac5019e24ab640bc0a2608384dcdb5fb53c43cb89856d8667c82b26f7b9483b414abfece9a88c7e64e44ed0ea33c958270837e73235243f3ed7d289edaa"
+				},
+				"length": 85681071
+			},
+			"php/8.5.13/windows-amd64/php-8.5.13-nts-Win32-vs17-x64.zip": {
+				"custom": {
+					"marsa": {
+						"component": "php",
+						"version": "8.5.13",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "zip",
+						"urls": [
+							"https://windows.php.net/downloads/releases/php-8.5.13-nts-Win32-vs17-x64.zip"
+						],
+						"upstream": "https://windows.php.net/downloads/releases/php-8.5.13-nts-Win32-vs17-x64.zip",
+						"upstreamCheck": "sha256 from windows.php.net/downloads/releases/releases.json"
+					}
+				},
+				"hashes": {
+					"sha256": "4ae6c72bc0ca4f6b8f3e9b107874bae0135699f3aabe6c26a1f6103d040eea97",
+					"sha512": "c0cd93ed8b756bf22785d7d9122962f43fcad3f1097b2943783c712d423133e14484a64746313387a591896b08fcbd20a165f3023e08c9ab345c88095632e5b0"
+				},
+				"length": 36399949
+			},
+			"postgres/14.25.0/darwin-amd64/embedded-postgres-binaries-darwin-amd64-14.25.0.jar": {
+				"custom": {
+					"marsa": {
+						"component": "postgres",
+						"version": "14.25.0",
+						"os": "darwin",
+						"arch": "amd64",
+						"format": "jar",
+						"strip": true,
+						"urls": [
+							"https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-darwin-amd64/14.25.0/embedded-postgres-binaries-darwin-amd64-14.25.0.jar"
+						],
+						"upstream": "https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-darwin-amd64/14.25.0/embedded-postgres-binaries-darwin-amd64-14.25.0.jar",
+						"upstreamCheck": "sha1 from Maven Central + pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "15e88631a292a4578c30a8ec40812d1d716d73ac687fbe6a1f4b284745540787",
+					"sha512": "ea7fd210993d5b4ca22acb7314cdc9d7480eb9a99e57c2843f401699b8d3669aa5b34f40d2fee797bd486d9a2bc0496a325022dae7d83ffb18a5a73567ff4299"
+				},
+				"length": 56984332
+			},
+			"postgres/14.25.0/darwin-arm64/embedded-postgres-binaries-darwin-arm64v8-14.25.0.jar": {
+				"custom": {
+					"marsa": {
+						"component": "postgres",
+						"version": "14.25.0",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "jar",
+						"strip": true,
+						"urls": [
+							"https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-darwin-arm64v8/14.25.0/embedded-postgres-binaries-darwin-arm64v8-14.25.0.jar"
+						],
+						"upstream": "https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-darwin-arm64v8/14.25.0/embedded-postgres-binaries-darwin-arm64v8-14.25.0.jar",
+						"upstreamCheck": "sha1 from Maven Central + pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "936e4b3cc9f8a65ced1514d4c766a631f96163cffa9140a755888bfd26ea9e88",
+					"sha512": "0beec0c08d2f94ef9ad4b3627cf53dd99c49db09635a03a6abccf1e24545a98eac7efb2e90842d3c9ce0e364b54ffaad62b12554b737e485e0ac7820b4de3b98"
+				},
+				"length": 56984332
+			},
+			"postgres/14.25.0/linux-amd64/embedded-postgres-binaries-linux-amd64-14.25.0.jar": {
+				"custom": {
+					"marsa": {
+						"component": "postgres",
+						"version": "14.25.0",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "jar",
+						"strip": true,
+						"urls": [
+							"https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-linux-amd64/14.25.0/embedded-postgres-binaries-linux-amd64-14.25.0.jar"
+						],
+						"upstream": "https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-linux-amd64/14.25.0/embedded-postgres-binaries-linux-amd64-14.25.0.jar",
+						"upstreamCheck": "sha1 from Maven Central + pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "734a877438a5b50ef457e6bd628eb9ad5272a214c2b6050d9529fc2f2502a9fa",
+					"sha512": "8ac9c8dda2d8725d41e53de69479fe77302733d366c1b30bb35af3c6bcc2b57ee694cc9a4dd21897709868bd6dc81b014a54f9ee087064dba65d925825cdd1b8"
+				},
+				"length": 14549903
+			},
+			"postgres/14.25.0/linux-arm64/embedded-postgres-binaries-linux-arm64v8-14.25.0.jar": {
+				"custom": {
+					"marsa": {
+						"component": "postgres",
+						"version": "14.25.0",
+						"os": "linux",
+						"arch": "arm64",
+						"format": "jar",
+						"strip": true,
+						"urls": [
+							"https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-linux-arm64v8/14.25.0/embedded-postgres-binaries-linux-arm64v8-14.25.0.jar"
+						],
+						"upstream": "https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-linux-arm64v8/14.25.0/embedded-postgres-binaries-linux-arm64v8-14.25.0.jar",
+						"upstreamCheck": "sha1 from Maven Central + pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "88eebdb00830643b6aa59455d5710b838aa08c0082953ba7aff341499d299aab",
+					"sha512": "2ee2f956f95341f83c4810d0abbc6fb1a7e0812678fcfe6a4ddc28f532e39b82c801a5cc0078ceb04146d75333c993c51ff15946db48cd445129e95d3c814b2b"
+				},
+				"length": 13602465
+			},
+			"postgres/14.25.0/windows-amd64/embedded-postgres-binaries-windows-amd64-14.25.0.jar": {
+				"custom": {
+					"marsa": {
+						"component": "postgres",
+						"version": "14.25.0",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "jar",
+						"strip": true,
+						"urls": [
+							"https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-windows-amd64/14.25.0/embedded-postgres-binaries-windows-amd64-14.25.0.jar"
+						],
+						"upstream": "https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-windows-amd64/14.25.0/embedded-postgres-binaries-windows-amd64-14.25.0.jar",
+						"upstreamCheck": "sha1 from Maven Central + pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "cfb75d9c3d02070ac435b6167e2fc8110fc11b9c63caa1187208b72ef8e1980b",
+					"sha512": "1d5d34673df5bfbb5feb1d18a527d51c96f28a3f7ce074ff65961407d8f7318b4ed4dfb3045b424b205bc72f3d38c88aa29d7c43df079ab14c2147eb7ad52058"
+				},
+				"length": 21243223
+			},
+			"postgres/15.20.0/darwin-amd64/embedded-postgres-binaries-darwin-amd64-15.20.0.jar": {
+				"custom": {
+					"marsa": {
+						"component": "postgres",
+						"version": "15.20.0",
+						"os": "darwin",
+						"arch": "amd64",
+						"format": "jar",
+						"strip": true,
+						"urls": [
+							"https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-darwin-amd64/15.20.0/embedded-postgres-binaries-darwin-amd64-15.20.0.jar"
+						],
+						"upstream": "https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-darwin-amd64/15.20.0/embedded-postgres-binaries-darwin-amd64-15.20.0.jar",
+						"upstreamCheck": "sha1 from Maven Central + pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "747ba751f4d129c0ca3898fa4f2f34c9cb4ac14b1ffc52030c46c14fe6e0c68e",
+					"sha512": "011deac9e3408337403ccd16338ba3f00e49b0396ee5b5a5dc5ad8b57109f0860da74fd46dc5536880269993f3e0e655758e01d9ac72a90a20de5397ab332834"
+				},
+				"length": 61308966
+			},
+			"postgres/15.20.0/darwin-arm64/embedded-postgres-binaries-darwin-arm64v8-15.20.0.jar": {
+				"custom": {
+					"marsa": {
+						"component": "postgres",
+						"version": "15.20.0",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "jar",
+						"strip": true,
+						"urls": [
+							"https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-darwin-arm64v8/15.20.0/embedded-postgres-binaries-darwin-arm64v8-15.20.0.jar"
+						],
+						"upstream": "https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-darwin-arm64v8/15.20.0/embedded-postgres-binaries-darwin-arm64v8-15.20.0.jar",
+						"upstreamCheck": "sha1 from Maven Central + pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "b53755b12f983768fd7addda8ba3c9de9c30d3b61a2561c6efff42159495b0b5",
+					"sha512": "98efbe83d6bd56bd68375af36883be305e202607de747863ee5921a1301350cc0c9d74f10cdbfcd82029b5abfff7d77120693f638587402c8e2a3da45dd60069"
+				},
+				"length": 61308966
+			},
+			"postgres/15.20.0/linux-amd64/embedded-postgres-binaries-linux-amd64-15.20.0.jar": {
+				"custom": {
+					"marsa": {
+						"component": "postgres",
+						"version": "15.20.0",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "jar",
+						"strip": true,
+						"urls": [
+							"https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-linux-amd64/15.20.0/embedded-postgres-binaries-linux-amd64-15.20.0.jar"
+						],
+						"upstream": "https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-linux-amd64/15.20.0/embedded-postgres-binaries-linux-amd64-15.20.0.jar",
+						"upstreamCheck": "sha1 from Maven Central + pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "d3cffb109f1efe8a5c8c3047188c08320960c099dc1499357bf721b63eed78b5",
+					"sha512": "88e1d59218deb2706c4e75b1fd6d5118fb57b2f43529b98e9f3b603d7c0de46a4e3bd904f8ef03e73e152915a4a7494a15b985c6298a045b4c5cba02ec8bf660"
+				},
+				"length": 14623471
+			},
+			"postgres/15.20.0/linux-arm64/embedded-postgres-binaries-linux-arm64v8-15.20.0.jar": {
+				"custom": {
+					"marsa": {
+						"component": "postgres",
+						"version": "15.20.0",
+						"os": "linux",
+						"arch": "arm64",
+						"format": "jar",
+						"strip": true,
+						"urls": [
+							"https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-linux-arm64v8/15.20.0/embedded-postgres-binaries-linux-arm64v8-15.20.0.jar"
+						],
+						"upstream": "https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-linux-arm64v8/15.20.0/embedded-postgres-binaries-linux-arm64v8-15.20.0.jar",
+						"upstreamCheck": "sha1 from Maven Central + pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "c522fabf44e747d73e539d8213e4c3e3f7baae6b6956e5f018c06a2b658e5625",
+					"sha512": "c461bb2bd98bd48d078055026bd29eeef6fdea5a7efa5b4310525816a27dceba7dfdfc4fde17b8a3a07b56d0a130902645938b86a576fbb9d8e050397ff7fca1"
+				},
+				"length": 13671801
+			},
+			"postgres/15.20.0/windows-amd64/embedded-postgres-binaries-windows-amd64-15.20.0.jar": {
+				"custom": {
+					"marsa": {
+						"component": "postgres",
+						"version": "15.20.0",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "jar",
+						"strip": true,
+						"urls": [
+							"https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-windows-amd64/15.20.0/embedded-postgres-binaries-windows-amd64-15.20.0.jar"
+						],
+						"upstream": "https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-windows-amd64/15.20.0/embedded-postgres-binaries-windows-amd64-15.20.0.jar",
+						"upstreamCheck": "sha1 from Maven Central + pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "30f1f9cba838df729a4a1e20786473e7cda8573caa16a7d3636168f70743800b",
+					"sha512": "3c2173d2bd886bbd3f503d641129113bc5f0b915e5ba009f143965c9e29524e878a6a51393d1235d624c93337c7a0c67f52c336e50c229b7fab795360d3f0c98"
+				},
+				"length": 22772936
+			},
+			"postgres/16.16.0/darwin-amd64/embedded-postgres-binaries-darwin-amd64-16.16.0.jar": {
+				"custom": {
+					"marsa": {
+						"component": "postgres",
+						"version": "16.16.0",
+						"os": "darwin",
+						"arch": "amd64",
+						"format": "jar",
+						"strip": true,
+						"urls": [
+							"https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-darwin-amd64/16.16.0/embedded-postgres-binaries-darwin-amd64-16.16.0.jar"
+						],
+						"upstream": "https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-darwin-amd64/16.16.0/embedded-postgres-binaries-darwin-amd64-16.16.0.jar",
+						"upstreamCheck": "sha1 from Maven Central + pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "551a49cfc9997905b271bc49e06e5e55f2874e1606d8ff88993700520addab30",
+					"sha512": "d5243348c6814afcc0dd05fbbc9f9fb8aafe02b0a543be4d7217f14ef0d4ac376bfc11db702d9672e4cd6928969480ea9d48e680ca989f9492c70bd2d6b2a855"
+				},
+				"length": 61951880
+			},
+			"postgres/16.16.0/darwin-arm64/embedded-postgres-binaries-darwin-arm64v8-16.16.0.jar": {
+				"custom": {
+					"marsa": {
+						"component": "postgres",
+						"version": "16.16.0",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "jar",
+						"strip": true,
+						"urls": [
+							"https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-darwin-arm64v8/16.16.0/embedded-postgres-binaries-darwin-arm64v8-16.16.0.jar"
+						],
+						"upstream": "https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-darwin-arm64v8/16.16.0/embedded-postgres-binaries-darwin-arm64v8-16.16.0.jar",
+						"upstreamCheck": "sha1 from Maven Central + pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "f8c8cbd962a25a15e918fe094813a9ad48e6c99e0c9e93a1cf98b986cb840dd7",
+					"sha512": "27ff5cb7da459e1d743081a477fe7857ec4b5379416e42e39f6d995c4c31ddd0a0c83361dc14e382401863e1e2b0f39262904308ce9b3174e12b9f92e69130be"
+				},
+				"length": 61951880
+			},
+			"postgres/16.16.0/linux-amd64/embedded-postgres-binaries-linux-amd64-16.16.0.jar": {
+				"custom": {
+					"marsa": {
+						"component": "postgres",
+						"version": "16.16.0",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "jar",
+						"strip": true,
+						"urls": [
+							"https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-linux-amd64/16.16.0/embedded-postgres-binaries-linux-amd64-16.16.0.jar"
+						],
+						"upstream": "https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-linux-amd64/16.16.0/embedded-postgres-binaries-linux-amd64-16.16.0.jar",
+						"upstreamCheck": "sha1 from Maven Central + pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "585c1697098e5fbc8716b26901cdb3a829e6f3be5b5efa13dfe87b7e5cc55f5b",
+					"sha512": "c33f4324623c2b931a74054f0d9c77b90106521ffb1d3a173a833980c04decc3b7be8417134e9bc55f09249f967cea1bd05dd963ff2fe3c3f66d9a7d850b213e"
+				},
+				"length": 14723129
+			},
+			"postgres/16.16.0/linux-arm64/embedded-postgres-binaries-linux-arm64v8-16.16.0.jar": {
+				"custom": {
+					"marsa": {
+						"component": "postgres",
+						"version": "16.16.0",
+						"os": "linux",
+						"arch": "arm64",
+						"format": "jar",
+						"strip": true,
+						"urls": [
+							"https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-linux-arm64v8/16.16.0/embedded-postgres-binaries-linux-arm64v8-16.16.0.jar"
+						],
+						"upstream": "https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-linux-arm64v8/16.16.0/embedded-postgres-binaries-linux-arm64v8-16.16.0.jar",
+						"upstreamCheck": "sha1 from Maven Central + pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "7cdd4ec403fda0ddfceca8862efad3b319b2e45bf7bee63235c632b8d45e3536",
+					"sha512": "bb8b48ba686b93e55249aa292e9c45b847bde71edbbcfe8d665b11ba357f8571c2dedd96d257017874268d331c2cbeb93a70b03e6574c8b06c1d3d679ff607d3"
+				},
+				"length": 13771171
+			},
+			"postgres/16.16.0/windows-amd64/embedded-postgres-binaries-windows-amd64-16.16.0.jar": {
+				"custom": {
+					"marsa": {
+						"component": "postgres",
+						"version": "16.16.0",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "jar",
+						"strip": true,
+						"urls": [
+							"https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-windows-amd64/16.16.0/embedded-postgres-binaries-windows-amd64-16.16.0.jar"
+						],
+						"upstream": "https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-windows-amd64/16.16.0/embedded-postgres-binaries-windows-amd64-16.16.0.jar",
+						"upstreamCheck": "sha1 from Maven Central + pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "f9244f7a47415f8b777b6113b59209033de598965340926d992a70dcf3f557ad",
+					"sha512": "8f3402cea5bc38be9e422c5f4a1204a4307f8db192bf3af06fabdb56f070b5520f94a71a13bc9933f3114e865d3499cf7bb4cac688f8b6a864c350ac8a803506"
+				},
+				"length": 23547644
+			},
+			"postgres/17.12.0/darwin-amd64/embedded-postgres-binaries-darwin-amd64-17.12.0.jar": {
+				"custom": {
+					"marsa": {
+						"component": "postgres",
+						"version": "17.12.0",
+						"os": "darwin",
+						"arch": "amd64",
+						"format": "jar",
+						"strip": true,
+						"urls": [
+							"https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-darwin-amd64/17.12.0/embedded-postgres-binaries-darwin-amd64-17.12.0.jar"
+						],
+						"upstream": "https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-darwin-amd64/17.12.0/embedded-postgres-binaries-darwin-amd64-17.12.0.jar",
+						"upstreamCheck": "sha1 from Maven Central + pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "aa639f96ffc1358a6191364835d93a8739289cee01d95ff1eab54ffe365625a8",
+					"sha512": "9cee83f1923ff21504b55995580bebdfb6d6d4cc61c71657a29c1bc0fcefd381e5e0e20ca0f19dbd3de961f1bf57dbb4b4856a678d68112fc29191de9da5e392"
+				},
+				"length": 62186320
+			},
+			"postgres/17.12.0/darwin-arm64/embedded-postgres-binaries-darwin-arm64v8-17.12.0.jar": {
+				"custom": {
+					"marsa": {
+						"component": "postgres",
+						"version": "17.12.0",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "jar",
+						"strip": true,
+						"urls": [
+							"https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-darwin-arm64v8/17.12.0/embedded-postgres-binaries-darwin-arm64v8-17.12.0.jar"
+						],
+						"upstream": "https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-darwin-arm64v8/17.12.0/embedded-postgres-binaries-darwin-arm64v8-17.12.0.jar",
+						"upstreamCheck": "sha1 from Maven Central + pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "31fcf0b329fa909e050c1bc615bdb0fd6180add1043c2612f5acd5a086449c0b",
+					"sha512": "8f1e40ceff2392658e455362b028ab8cb249b0af5721eaf3cd98601d679c582f089e91380f649fb5163a13f5aeb86f0b0dd583d6757f6c59d92804d90a4833b6"
+				},
+				"length": 62186320
+			},
+			"postgres/17.12.0/linux-amd64/embedded-postgres-binaries-linux-amd64-17.12.0.jar": {
+				"custom": {
+					"marsa": {
+						"component": "postgres",
+						"version": "17.12.0",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "jar",
+						"strip": true,
+						"urls": [
+							"https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-linux-amd64/17.12.0/embedded-postgres-binaries-linux-amd64-17.12.0.jar"
+						],
+						"upstream": "https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-linux-amd64/17.12.0/embedded-postgres-binaries-linux-amd64-17.12.0.jar",
+						"upstreamCheck": "sha1 from Maven Central + pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "7a8951dc117490f2d4161600836c8b1055306aff86e0a472aad55457651e5cbd",
+					"sha512": "52e9096d71e10294c4cf59161bf0fa6ae95d78dd726a15dfd91a32790ca24e71aa750c0d832c6b4117770a8d876c5a812f1a74ef3a4372095673ad9d01a41807"
+				},
+				"length": 14966948
+			},
+			"postgres/17.12.0/linux-arm64/embedded-postgres-binaries-linux-arm64v8-17.12.0.jar": {
+				"custom": {
+					"marsa": {
+						"component": "postgres",
+						"version": "17.12.0",
+						"os": "linux",
+						"arch": "arm64",
+						"format": "jar",
+						"strip": true,
+						"urls": [
+							"https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-linux-arm64v8/17.12.0/embedded-postgres-binaries-linux-arm64v8-17.12.0.jar"
+						],
+						"upstream": "https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-linux-arm64v8/17.12.0/embedded-postgres-binaries-linux-arm64v8-17.12.0.jar",
+						"upstreamCheck": "sha1 from Maven Central + pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "b1b880df7027b711852b6fb64d8ceb4d149e1d02bc5fc7665b6af881c64d0fdc",
+					"sha512": "e13301034b188e41246adc136b23207e38dca12e78600538592279228144014d2d981704015310842a98a84e45d364318867f6b73c869e2e221f93403b3bf98b"
+				},
+				"length": 13919492
+			},
+			"postgres/17.12.0/windows-amd64/embedded-postgres-binaries-windows-amd64-17.12.0.jar": {
+				"custom": {
+					"marsa": {
+						"component": "postgres",
+						"version": "17.12.0",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "jar",
+						"strip": true,
+						"urls": [
+							"https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-windows-amd64/17.12.0/embedded-postgres-binaries-windows-amd64-17.12.0.jar"
+						],
+						"upstream": "https://repo1.maven.org/maven2/io/zonky/test/postgres/embedded-postgres-binaries-windows-amd64/17.12.0/embedded-postgres-binaries-windows-amd64-17.12.0.jar",
+						"upstreamCheck": "sha1 from Maven Central + pinned sha256 (no upstream checksum; two independent downloads, reviewed)"
+					}
+				},
+				"hashes": {
+					"sha256": "bebadbe868ed53adb1c12033a381e41005915205ea9fedaa2349f5467fa7016b",
+					"sha512": "12be756fe93044f9f049f7732ed66bcc841367bda81f5bc19a1072278ecc85f6121a98f3029c2fd1b92540a6d1756aaca2ad0beaa22aafe80c0ec2af8f3c3431"
+				},
+				"length": 23884116
+			},
+			"redis/8.1.9/linux-amd64/valkey-8.1.9-jammy-x86_64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "redis",
+						"version": "8.1.9",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://download.valkey.io/releases/valkey-8.1.9-jammy-x86_64.tar.gz"
+						],
+						"upstream": "https://download.valkey.io/releases/valkey-8.1.9-jammy-x86_64.tar.gz",
+						"upstreamCheck": "sha256 published by download.valkey.io"
+					}
+				},
+				"hashes": {
+					"sha256": "2d9282868c39e98ef636abf68b46a2c7741c4fbeeb4a0a1327070dbc4dce194f",
+					"sha512": "b69bbca2b92a8b8463a430f597213af3b9fed529e994746083f380b7049ad6583e1b4195fa47592760ea2382e3426f723e2c32987d24fb08bf8bd89da0cb5b55"
+				},
+				"length": 36047848
+			},
+			"redis/8.1.9/linux-arm64/valkey-8.1.9-jammy-arm64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "redis",
+						"version": "8.1.9",
+						"os": "linux",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://download.valkey.io/releases/valkey-8.1.9-jammy-arm64.tar.gz"
+						],
+						"upstream": "https://download.valkey.io/releases/valkey-8.1.9-jammy-arm64.tar.gz",
+						"upstreamCheck": "sha256 published by download.valkey.io"
+					}
+				},
+				"hashes": {
+					"sha256": "d1b1e99f9e737ab42a720cca25f795c5c62648a1f79bd06f46381deca522f541",
+					"sha512": "8a9ceaa5325a3790a7cda37b367cfb685fddeb4a1f09d3d1e5235951f7eec1cc0fb4ae1aaff6fc7bc4826b41151373cf59c7f3ff6c88ae45f728f1e89809b58e"
+				},
+				"length": 36000895
+			},
+			"redis/8.12.1/windows-amd64/Redis-8.12.1-Windows-x64-msys2.zip": {
+				"custom": {
+					"marsa": {
+						"component": "redis",
+						"version": "8.12.1",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "zip",
+						"strip": true,
+						"urls": [
+							"https://github.com/redis-windows/redis-windows/releases/download/8.12.1/Redis-8.12.1-Windows-x64-msys2.zip"
+						],
+						"upstream": "https://github.com/redis-windows/redis-windows/releases/download/8.12.1/Redis-8.12.1-Windows-x64-msys2.zip",
+						"upstreamCheck": "sha256 digest of the GitHub release asset (redis-windows/redis-windows 8.12.1)"
+					}
+				},
+				"hashes": {
+					"sha256": "4483fe095a9c72f1f2cded83e219a35e24d54edd2b5e36b25474823b5ba92723",
+					"sha512": "98af4347df83e7132e41e3f74e85bee7c9d3bea8eca689d8a6a16d0ebe04380cdf308959d75c2bc383eeed09ec4bccc8385e4ee9d3fdef37aa11f7adbb573aa0"
+				},
+				"length": 16071001
+			},
+			"redis/9.1.1/linux-amd64/valkey-9.1.1-jammy-x86_64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "redis",
+						"version": "9.1.1",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://download.valkey.io/releases/valkey-9.1.1-jammy-x86_64.tar.gz"
+						],
+						"upstream": "https://download.valkey.io/releases/valkey-9.1.1-jammy-x86_64.tar.gz",
+						"upstreamCheck": "sha256 published by download.valkey.io"
+					}
+				},
+				"hashes": {
+					"sha256": "18b1d9352a8527abd07a669057487fff4038e7bc3d0d1dc002cc134da090a9cb",
+					"sha512": "cfe3e2eff2d46129854a8f80f0a4a8742fdfe35b911b194424200a77606e3b8ec4b755a075a0d13b9a56e0ba88752fe143d0a2fd08f92633796ff490533f5a5f"
+				},
+				"length": 39446555
+			},
+			"redis/9.1.1/linux-arm64/valkey-9.1.1-jammy-arm64.tar.gz": {
+				"custom": {
+					"marsa": {
+						"component": "redis",
+						"version": "9.1.1",
+						"os": "linux",
+						"arch": "arm64",
+						"format": "tar.gz",
+						"strip": true,
+						"urls": [
+							"https://download.valkey.io/releases/valkey-9.1.1-jammy-arm64.tar.gz"
+						],
+						"upstream": "https://download.valkey.io/releases/valkey-9.1.1-jammy-arm64.tar.gz",
+						"upstreamCheck": "sha256 published by download.valkey.io"
+					}
+				},
+				"hashes": {
+					"sha256": "7a4f501d09f20f96847f41f88ad5bd2b61f0f86fcbc20c4ec5d8bbfe9b6f95c1",
+					"sha512": "647dc3a7166ace4794e995b8c8aa8b75bb6222451bf14b9a476b911185ff28c513177e32dd1cebac03fcdbc87b0de543a356d916f63cd11bf43c9b3c8e38e80b"
+				},
+				"length": 39534155
+			},
+			"rustfs/1.0.7/darwin-arm64/rustfs-macos-aarch64-v1.0.7.zip": {
+				"custom": {
+					"marsa": {
+						"component": "rustfs",
+						"version": "1.0.7",
+						"os": "darwin",
+						"arch": "arm64",
+						"format": "zip",
+						"strip": true,
+						"binary": "rustfs",
+						"urls": [
+							"https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-macos-aarch64-v1.0.7.zip"
+						],
+						"upstream": "https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-macos-aarch64-v1.0.7.zip",
+						"upstreamCheck": "sha256 digest of the GitHub release asset (rustfs/rustfs 1.0.7)"
+					}
+				},
+				"hashes": {
+					"sha256": "4b8c7cf06c9b1c640bf48efdb92f0ab6857cac2836f591f3642c81d2d2f0813f",
+					"sha512": "53f472b1ac8026b0f4bc4687566b8f81ef180d7b1fccfba3cc4f1ed388a4232bf80bee701b14507c2d63600bd91deace51120645f1e8bde027b64f2633d0b10c"
+				},
+				"length": 100487074
+			},
+			"rustfs/1.0.7/linux-amd64/rustfs-linux-x86_64-musl-v1.0.7.zip": {
+				"custom": {
+					"marsa": {
+						"component": "rustfs",
+						"version": "1.0.7",
+						"os": "linux",
+						"arch": "amd64",
+						"format": "zip",
+						"strip": true,
+						"binary": "rustfs",
+						"urls": [
+							"https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-x86_64-musl-v1.0.7.zip"
+						],
+						"upstream": "https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-x86_64-musl-v1.0.7.zip",
+						"upstreamCheck": "sha256 digest of the GitHub release asset (rustfs/rustfs 1.0.7)"
+					}
+				},
+				"hashes": {
+					"sha256": "c90a40ba8cdc1468c71029a4d65fdd13449720183d3a8e00bc61ab09fcd448a5",
+					"sha512": "3535448ae2b865644b3ab1d8da623daf8e54b9fbcb81f298cc7f790803f5fd605d31ddd18e2c4050a0a4d01c4ac96e72f7431c224c0e551c0aa019d13ace24cc"
+				},
+				"length": 112388130
+			},
+			"rustfs/1.0.7/linux-arm64/rustfs-linux-aarch64-musl-v1.0.7.zip": {
+				"custom": {
+					"marsa": {
+						"component": "rustfs",
+						"version": "1.0.7",
+						"os": "linux",
+						"arch": "arm64",
+						"format": "zip",
+						"strip": true,
+						"binary": "rustfs",
+						"urls": [
+							"https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-aarch64-musl-v1.0.7.zip"
+						],
+						"upstream": "https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-aarch64-musl-v1.0.7.zip",
+						"upstreamCheck": "sha256 digest of the GitHub release asset (rustfs/rustfs 1.0.7)"
+					}
+				},
+				"hashes": {
+					"sha256": "e2c6d45105dd05df2f35547fbebfacf40dfba6ec4f8c31b86e30934faea79e76",
+					"sha512": "5bb3f79bbc55b4b0c3691d1fd0f521ff0ab3f6d1a9a22720dc8dbe7bdd5d2c2732b10852a8facd7936a715b96e970fffacea052645bddde7a76b6084bd1a140c"
+				},
+				"length": 103469869
+			},
+			"rustfs/1.0.7/windows-amd64/rustfs-windows-x86_64-v1.0.7.zip": {
+				"custom": {
+					"marsa": {
+						"component": "rustfs",
+						"version": "1.0.7",
+						"os": "windows",
+						"arch": "amd64",
+						"format": "zip",
+						"strip": true,
+						"binary": "rustfs",
+						"urls": [
+							"https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-windows-x86_64-v1.0.7.zip"
+						],
+						"upstream": "https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-windows-x86_64-v1.0.7.zip",
+						"upstreamCheck": "sha256 digest of the GitHub release asset (rustfs/rustfs 1.0.7)"
+					}
+				},
+				"hashes": {
+					"sha256": "d8f58a799836d964bd16440a042028d870130288b7c0c0924471983027d8dce8",
+					"sha512": "e9f58d1f37df2bd798e9a4f0452b07e222a4399f35df8e2e117d20ab7db8f7f3fcf6205f252bb8ae575e56ffc4a17aa8bbed667031759ebd686f92a3ca06c138"
+				},
+				"length": 121635959
+			},
+			"wordpress/7.1.5/any-any/wordpress-7.1.5.zip": {
+				"custom": {
+					"marsa": {
+						"component": "wordpress",
+						"version": "7.1.5",
+						"os": "any",
+						"arch": "any",
+						"format": "zip",
+						"strip": true,
+						"urls": [
+							"https://wordpress.org/wordpress-7.1.5.zip"
+						],
+						"upstream": "https://wordpress.org/wordpress-7.1.5.zip",
+						"upstreamCheck": "sha1 published by wordpress.org"
+					}
+				},
+				"hashes": {
+					"sha256": "cd44160a3fcce179fe170331132fcfc05e84e2f9284e2aad38df2aea6edaeab1",
+					"sha512": "f8809c84b3fa6c0fb95a7004b5053528b402708d692d4921876a104d0ceaa5e4c66b124181d04ce2745be7c1851f6a83b5d899f5a5f366a2e3d196cc8c3881b0"
+				},
+				"length": 37245999
+			}
+		},
+		"version": 2
+	}
+}
